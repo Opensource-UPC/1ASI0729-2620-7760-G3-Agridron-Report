@@ -5191,7 +5191,7 @@ La distribución principal del trabajo considera que Alexander lidera Field Mana
 
 El objetivo del Sprint 4 es consolidar la ultima versión integrada de AgriDron Solutions: conectar la Web Application con todos los servicios RESTful desplegados.
 
-**Link del tablero de trabajo:** [https://trello.com/b/CjkRgi6w/agridron-sprint-3](https://trello.com/b/CjkRgi6w/agridron-sprint-3)
+**Link del tablero de trabajo:** [https://trello.com/b/eAMb10nY/agridron-sprint-4](https://trello.com/b/eAMb10nY/agridron-sprint-4)
 
 ![Sprint Backlog 4 en Trello](assets/chapter5/sprint-3.png)
 *Figura: Sprint Backlog 4 de AgriDron Solutions en Trello.*
