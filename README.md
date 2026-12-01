@@ -5275,6 +5275,8 @@ Las siguientes tablas presentan, para cada repositorio, los commits de implement
 
 **Repositorio:** [https://github.com/Opensource-UPC/AgiDron-LandingPage-7760-G3](https://github.com/Opensource-UPC/AgiDron-LandingPage-7760-G3)
 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
 | Opensource-UPC/AgiDron-LandingPage-7760-G3 | feature/Sprint-3 | 2d298a4 | feat(landing): update about-the-product video and web app links | — | 01/12/2026 |
 | Opensource-UPC/AgiDron-LandingPage-7760-G3 | main | d22fcee | Merge pull request #6 from Opensource-UPC/feature/Sprint-3 | feat(landing): update about-the-product video and web app links | 01/12/2026 |
 
@@ -5544,7 +5546,7 @@ Se completaron las vistas de los módulos de la Web Application y se conectaron 
 
 ![Detalle de misión](assets/chapter5/sprint4/webapp-mission-detail.png)
 
-*Figura: Detalle de una misión con las acciones para iniciarla, finalizarla y cancelarla, y la opción de reportar un incidente, conectadas a los endpoints de `/api/v1/missions`.*
+*Figura: Monitoreo de una misión en progreso, con su avance por etapas y las acciones para reportar un incidente, pausar la misión o finalizarla, conectadas a los endpoints de `/api/v1/missions`.*
 
 ###### Mantenimientos y fallas del dron
 
@@ -5827,7 +5829,7 @@ Las siguientes capturas muestran la interacción con la documentación desplegad
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 4 se publicaron nuevas versiones de los Web Services en Render y de la Web Application en Firebase Hosting. Los Web Services se volvieron a desplegar después de corregir la imagen de construcción del Dockerfile (commit `c6e6bb0`), y la Web Application se configuró para consumir los servicios desplegados, reemplazando las direcciones locales y los servicios simulados utilizados durante el desarrollo. El Landing Page no tuvo cambios en este sprint, por lo que no se volvió a desplegar y se mantiene la versión publicada en el Sprint 3.
+Durante el Sprint 4 se publicaron nuevas versiones de los tres productos. Los Web Services se volvieron a desplegar en Render después de corregir la imagen de construcción del Dockerfile (commit `c6e6bb0`), y la Web Application se configuró para consumir los servicios desplegados, reemplazando las direcciones locales y los servicios simulados utilizados durante el desarrollo, y se publicó en Firebase Hosting. El Landing Page también se volvió a publicar en Firebase Hosting con la versión final del Video About-the-Product y los enlaces corregidos hacia la Web Application.
 
 | Producto | Plataforma | Enlace |
 |---|---|---|
@@ -6506,7 +6508,7 @@ Estas apreciaciones corresponden a una entrevista individual. Sirven como eviden
 
 ## 5.4. Video About-the-Product
 
-El Video About-the-Product está dirigido a los visitantes del Landing Page que desean conocer la propuesta de AgriDron Solutions y a los usuarios de la Web Application que buscan entender cómo realizar sus tareas en la plataforma. Mantiene el tono cercano y profesional del producto, e incluye testimonios de usuarios que participaron en las entrevistas de validación.
+El Video About-the-Product está dirigido a los visitantes del Landing Page que desean conocer la propuesta de AgriDron Solutions y a los usuarios de la Web Application que buscan entender cómo realizar sus tareas en la plataforma. Presenta un recorrido por la versión final de la Web Application, conectada a los Web Services desplegados, con un tono cercano y profesional, consistente con el del producto.
 
 ![Captura del Video About-the-Product](assets/chapter5/sprint3/ScreenshotAboutTheProduct.png)
 
@@ -6519,7 +6521,9 @@ El Video About-the-Product está dirigido a los visitantes del Landing Page que 
 
 **Descripción del contenido**
 
-El video presenta la versión final de AgriDron Solutions, con la Web Application conectada a los Web Services desplegados. Inicia con el registro de usuarios por rol y el inicio de sesión, y continúa con el dashboard con el estado del clima y la alerta de viento que indica cuándo no se recomienda fumigar; la gestión de fincas, parcelas y cultivos; la creación de una misión de fumigación con la selección de la parcela, el dron y el agroquímico; la delimitación de áreas de fumigación sobre el mapa; el inicio, la finalización y la cancelación de una misión; los módulos de drones, boquillas, agroquímicos, mantenimientos y fallas; y los reportes con exportación a PDF. Luego, los usuarios comparten su experiencia: destacan que la plataforma centraliza en un solo lugar la información que antes manejaban por WhatsApp y Excel, que las parcelas delimitadas en el mapa les ahorrarían entre 40 minutos y una hora de reconocimiento en campo, y que las alertas climáticas y el reporte técnico les ayudan a justificar una suspensión ante el agricultor.
+El video inicia en el dashboard, con el widget del clima (temperatura, humedad, viento, precipitación y probabilidad de lluvia) y la indicación de si las condiciones son favorables para fumigar. Luego recorre la gestión de fincas y parcelas, incluyendo el registro de una nueva parcela delimitada sobre el mapa con el cálculo automático de su área, y la gestión de cultivos. Continúa con el registro de un área de fumigación dentro de la parcela, la flota de drones con su detalle y el cambio de boquilla, y el inventario de agroquímicos.
+
+La parte central del video muestra el ciclo completo de una misión de fumigación: su registro en un asistente por pasos (finca, parcela y área de fumigación, validación del clima, fecha, horario, dron y agroquímico), su autorización, su inicio y su finalización. Al finalizar la misión se genera su reporte, que puede visualizarse y exportarse en PDF, JSON o Excel. El recorrido termina con el uso de insumos, la comparación entre parcelas, los indicadores de rendimiento y el perfil del usuario con su rol.
 
 ## Conclusiones y recomendaciones
 <p align="justify">
@@ -6591,7 +6595,8 @@ En conclusión, AgriDron Solutions constituye una primera versión funcional de 
 <div style="page-break-after: always;"></div>
 
 # Video About-The-Team
-El Video About-the-Team resume el proceso de trabajo del equipo AgriDron durante el ciclo de vida del proyecto, desde el needfinding y el diseño hasta la implementación y el despliegue de la Landing Page, la Web Application y los Web Services. Incluye escenas de las sesiones de trabajo del equipo y el testimonio ante cámara de cada integrante sobre las actividades realizadas, el Bounded Context a su cargo y las competencias desarrolladas. El video está incrustado en la sección Equipo del Landing Page.
+
+El Video About-the-Team presenta el testimonio ante cámara de los integrantes del equipo AgriDron sobre el trabajo realizado durante el proyecto. Cada integrante describe el Bounded Context a su cargo, las decisiones técnicas que tomó y lo que aprendió, incluyendo el consumo de APIs externas, la organización del código por capas siguiendo Domain-Driven Design, la implementación de endpoints en Spring Boot y la integración entre el frontend y el backend. El video cierra con una retrospectiva sobre la dinámica del equipo: sus fortalezas, como la buena relación entre los integrantes y el cumplimiento de responsabilidades, y sus oportunidades de mejora, como la comunicación por WhatsApp y la presión en las fechas de entrega.
 
 ![Captura del Video About-the-Team](assets/chapter5/sprint4/about-the-team.png)
 
@@ -6599,19 +6604,17 @@ El Video About-the-Team resume el proceso de trabajo del equipo AgriDron durante
 
 | Campo | Detalle |
 |---|---|
-| YouTube (incrustado en el Landing Page) | [Ver video](https://youtu.be/Rp80VaA6blU) |
-| Duración | DURACION |
+| YouTube (incrustado en el Landing Page) | [Ver video](https://youtu.be/hOdPidb9wbg) |
+| Duración | 04:58 |
 
 **Pauta de contenido**
 
 | Inicio (hh:mm:ss) | Sección |
 |---|---|
-| 00:00:00 | Presentación del equipo |
-| HH:MM:SS | Proceso de trabajo del equipo |
-| HH:MM:SS | Testimonio de Damacen Galindo, Italo Gianfranco |
-| HH:MM:SS | Testimonio de Nicho Huillcañahui, Edwin Noe |
-| HH:MM:SS | Testimonio de Vásquez Roncal, Alexander Felipe |
-| HH:MM:SS | Retrospectiva y cierre |
+| 00:00:00 | Testimonio de Damacen Galindo, Italo Gianfranco: Bounded Context Weather Integration, integración con Open-Meteo y reglas de alerta climática |
+| 00:01:12 | Testimonio de Nicho Huillcañahui, Edwin Noe: Bounded Context Inventory & Resource Management, endpoints de drones y boquillas, y aprendizajes de la integración entre frontend y backend |
+| 00:03:36 | Testimonio de Vásquez Roncal, Alexander Felipe: retrospectiva del trabajo en equipo, fortalezas y oportunidades de mejora |
+| 00:04:52 | Cierre del video |
 
 # Bibliografía
 
