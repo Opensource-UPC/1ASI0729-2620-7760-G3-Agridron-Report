@@ -91,6 +91,11 @@
 | 2.4.0 | 04/11/2026 | Nicho Huillcañahui, Edwin Noe | Actualización de Inventory & Resource Management: User Stories DR-001 a DR-006, Technical Stories TU-020 a TU-022 y nueva TU-027, Ubiquitous Language, Bounded Context, arquitectura, arquitectura de información, restricciones de base de datos y estado de las tareas del Sprint 2. |
 | 2.5.0 | 08/11/2026 | Sayago Vidal, Sebastián Leonardo | Implementación del base del contenido del Sprint 3. Actualizacion de contenido de Sprint 1 y 2 |
 | 2.5.1 | 11/11/2026 | Sayago Vidal, Sebastián Leonardo | Correcciones de contenido del sprint 3 |
+| 2.6.0 | 12/11/2026 | Nicho Huillcañahui, Edwin Noe | Reestructuración del Sprint Backlog 3 (5.2.3.3): User Stories de Landing Page, Web Application y Web Services descompuestas en varias tareas, Task IDs únicos, títulos del Product Backlog, estados normalizados (To-do / In-Process / To-Review / Done) |
+| 2.8.0 | 12/11/2026 | Nicho Huillcañahui, Edwin Noe |  Corrección de las evidencias del Sprint 3 según el enunciado. Ordenar la sección de registro de entrevistas de validación. Corrección de la sección Video About-the-Product y enlace del video de exposición AV2 en el anexo de Videos de Exposiciones. |
+| 2.9.0 | 01/12/2026 | Nicho Huillcañahui, Edwin Noe - Alexander Vazques | Implementación del Sprint 4 (5.2.4): Sprint Planning, Aspect Leaders and Collaborators, Sprint Backlog y evidencias de desarrollo, ejecución, documentación de servicios, despliegue y colaboración. |
+| 2.9.1 | 01/12/2026 | Damacen Galindo, Italo Gianfranco; Vásquez Roncal, Alexander Felipe | Evidencias de Web Services y Web Application del Sprint 4: endpoints de IAM, Flight Operations e Inventory & Resource Management, capturas de Swagger UI y despliegue en Render y Firebase. |
+| 3.0.0 | 01/12/2026 | Nicho Huillcañahui, Edwin Noe | Versión final TB2: corrección de la retroalimentación (Velocity de Sprints 3 y 4, tabla de contenidos, Collaboration Insights, Student Outcome, conclusiones, Video About-the-Product, Video About-the-Team y Anexo de Videos de Exposiciones). |
 
 
 ## Project Report Collaboration Insights
@@ -119,8 +124,22 @@ Entre el 30/09/2026 y el 06/10/2026, el equipo incorporó las correcciones deriv
 Entre el 28/10/2026 y el 10/11/2026, el equipo incorporó las correcciones derivadas de la retroalimentación de TB1. Se realizó en conjunto la finalización del frontend, landing page y la primera version del backend. Damacen Galindo, Italo Gianfranco y Sayago Vidal, Sebastián Leonardo actualizaron los Sprint 1 y 2, y se implemento el contenido respectivo del Sprint 3. Vásquez Roncal, Alexander Felipe realizó el deployment y actualización de Landing Page, Frontend y Backend.
 
 ![Contributors del repositorio del informe en AV2](assets/collaboration/report_contributors_av2.png)
+![Analíticos de contribución AV2](assets/sprint4/report-insights-av2.png)
+
+*Figura: Analíticas de contribución del repositorio del informe durante AV2 (Insights > Contributors, rama main). Se observa la actividad de los integrantes entre el 28/10/2026 y el 10/11/2026, concentrada en la documentación del Sprint 3 y las correcciones de los Sprints 1 y 2.*
 
 <div style="page-break-after: always;"></div>
+
+
+#### Entrega TB2
+
+Entre el 16/11/2026 y el 01/12/2026, el equipo documentó el Sprint 4 e incorporó las correcciones de la retroalimentación de AV1 y AV2. Vásquez Roncal, Alexander Felipe registró las evidencias de Field Management y Flight Operations. Damacen Galindo, Italo Gianfranco documentó los endpoints de Inventory & Resource Management e Identity & Access Management en la sección de Services Documentation. Nicho Huillcañahui, Edwin Noe elaboró el Sprint Planning 4, el Sprint Backlog 4 y la sección de Team Collaboration Insights, actualizó el Registro de Versiones, el Student Outcome, las conclusiones y los anexos de videos. El trabajo se integró en develop mediante pull requests y se publicó en main como la versión 3.0.0 del informe.
+
+![Analíticos de contribución TB2](assets/chapter5/sprint4/report-insights-tb2.png)
+st
+*Figura: Analíticos de contribución del repositorio del informe durante TB2 (Insights > Contributors, rama main). Se evidencia la participación de los integrantes en la documentación del Sprint 4 y en la versión final del informe.*
+
+
 
 # Contenido
 
@@ -300,11 +319,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><b>Damacen Galindo, Italo Gianfranco</b></p>
         <p><b><i>AV1</i></b><br>Expuse el Capítulo I, presentando el perfil de la startup, la problemática y el proceso Lean UX con un lenguaje sencillo y apoyado en diapositivas con esquemas visuales. Al cierre de mi parte respondí las preguntas del docente para confirmar que la relación entre la problemática y la propuesta de valor se había comprendido.</p>
         <p><b><i>TB1</i></b><br>Expuse la primera parte de la presentación, que abarcó la carátula, la Landing Page y la arquitectura de la solución, y luego el Bounded Context Weather Integration. Adapté la explicación técnica al público usando los diagramas de diseño como guía y verifiqué con preguntas que se entendiera cómo la plataforma consulta el servicio meteorológico externo.</p>
-        <p><b><i>AV2</i></b><br>En el video About the Team expliqué ante cámara el Bounded Context Weather Integration y su integración con la API de Open-Meteo. Para que una audiencia no técnica entendiera su utilidad, describí con ejemplos concretos las reglas de alerta: si el viento supera los 15 km/h se muestra una alerta, y si el viento es de 15 km/h o menos, la temperatura está por debajo de 28 °C y no llueve, la aplicación indica que las condiciones son favorables para fumigar. También expliqué qué ve el usuario cuando no permite el acceso a su ubicación o cuando el servicio del clima no responde, y cerré con lo aprendido sobre el consumo de servicios externos y la organización del código por capas.</p>
+        <p><b><i>AV2</i></b><br>En el video About the Team expliqué ante cámara el Bounded Context Weather Integration y su integración con la API de Open-Meteo. Para que una audiencia no técnica entendiera su utilidad, describí con ejemplos concretos las reglas de alerta: si el viento supera los 15 km/h se muestra una alerta, y si el viento es de 15 km/h o menos, la temperatura está por debajo de 28 °C y no llueve, la aplicación indica que las condiciones son favorables para fumigar. También expliqué qué ve el usuario cuando no permite el acceso a su ubicación o cuando el servicio del clima no responde, y cerré con lo aprendido sobre el consumo de servicios externos y la organización del código por capas.</p><p><b><i>TB2</i></b><br>- Expuso en el video de TB2 los endpoints de Inventory & Resource Management y la documentación de los Web Services en Swagger UI.
         <p><b>Nicho Huillcañahui, Edwin Noe</b></p>
         <p><b><i>AV1</i></b><br>Participé en el video de exposición explicando los hallazgos del Capítulo II. Presenté los User Personas y sus necesidades con un lenguaje sencillo para una audiencia no técnica, apoyándome en las capturas de UXPressia en lugar de leer texto. En las entrevistas de Needfinding apliqué escucha activa, dejando hablar al entrevistado antes de repreguntar.</p>
         <p><b><i>TB1</i></b><br>Expuse el diseño del Bounded Context Inventory & Resource Management, explicando sus entidades (drones, agroquímicos, boquillas y mantenimiento), su organización en cuatro capas y sus endpoints. Usé los diagramas como apoyo visual y respondí las preguntas del docente para validar que la lógica de negocio del contexto había quedado clara.</p>
-        <p><b><i>AV2</i></b><br>En el video About the Team presenté ante cámara el Bounded Context Inventory & Resource Management, explicando qué gestiona (drones, agroquímicos, boquillas y mantenimientos) y cómo se priorizó completar la Web Application en Angular antes de avanzar con el backend. Comuniqué con claridad el alcance real de mi avance: alrededor del 40 % de los endpoints del contexto, correspondientes a las operaciones GET y POST de drones y boquillas, verificadas desde Swagger. Además, relacioné las decisiones de diseño DDD (aggregates, value objects y records de comandos) con el objetivo de que el módulo sea fácil de ampliar, y cerré con una reflexión sobre el paso de consumir una fake API en el frontend a construir los servicios reales e integrarlos con el apoyo del equipo. Mi avance también comprende la actualización de la landing page (se incluyen videos about the team y about the product)</p>
+        <p><b><i>AV2</i></b><br>En el video About the Team presenté ante cámara el Bounded Context Inventory & Resource Management, explicando qué gestiona (drones, agroquímicos, boquillas y mantenimientos) y cómo se priorizó completar la Web Application en Angular antes de avanzar con el backend. Comuniqué con claridad el alcance real de mi avance: alrededor del 40 % de los endpoints del contexto, correspondientes a las operaciones GET y POST de drones y boquillas, verificadas desde Swagger. Además, relacioné las decisiones de diseño DDD (aggregates, value objects y records de comandos) con el objetivo de que el módulo sea fácil de ampliar, y cerré con una reflexión sobre el paso de consumir una fake API en el frontend a construir los servicios reales e integrarlos con el apoyo del equipo. Mi avance también comprende la actualización de la landing page (se incluyen videos about the team y about the product)</p> <p><b><i>TB2</i></b><br>- Expuso en el video de TB2 los endpoints de Identity & Access Management y la autenticación con JWT, y respondió las preguntas de la sustentación sobre su implementación.
         <p><b>Ramírez Gutiérrez, Gabriel</b></p>
         <p><b><i>AV1</i></b><br>Presenté la propuesta de valor y el funcionamiento de la Landing Page, explicando la organización de sus secciones, los recursos visuales y la experiencia planteada para cada segmento de usuarios.</p>
         <p><b><i>TB1</i></b><br>Presenté la versión actualizada de la Landing Page mediante una demostración en vivo, mostrando cómo los call-to-action dirigen a cada segmento hacia la Web Application. Antes de la exposición ensayé la demostración con el equipo e incorporé sus observaciones para que el recorrido fuera claro para un público no técnico.</p>
@@ -316,12 +335,12 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><b>Vásquez Roncal, Alexander Felipe</b></p>
         <p><b><i>AV1</i></b><br>Expuse los Capítulos III y IV, explicando las User Stories, el Impact Mapping y los Mock-ups de la Landing Page y de la Web Application, con las pantallas como apoyo visual para que la audiencia relacionara cada requisito con su diseño.</p>
         <p><b><i>TB1</i></b><br>Expuse el Bounded Context Field Management, explicando cómo se registran fincas y parcelas, y escuché las observaciones del equipo sobre la integración de ramas antes de proponer una solución consensuada.</p>
-        <p><b><i>AV2</i></b><br>En el video About the Team compartí ante cámara una reflexión sobre la dinámica del equipo durante el proyecto. Destaqué sus fortalezas, como la buena relación entre los integrantes y el cumplimiento de las responsabilidades asignadas, y señalé con franqueza los aspectos por mejorar: la comunicación por WhatsApp y la acumulación de pendientes cerca de cada entrega. Usé un lenguaje cercano y directo para que tanto el docente como los visitantes de la Landing Page conocieran cómo trabajamos como equipo. Mis tareas principales fueron documentar el despliegue del back y actualizar la nueva versión de la landing Page incluyendo nuevas secciónes como precios y sección de preguntas.</p>
+        <p><b><i>AV2</i></b><br>En el video About the Team compartí ante cámara una reflexión sobre la dinámica del equipo durante el proyecto. Destaqué sus fortalezas, como la buena relación entre los integrantes y el cumplimiento de las responsabilidades asignadas, y señalé con franqueza los aspectos por mejorar: la comunicación por WhatsApp y la acumulación de pendientes cerca de cada entrega. Usé un lenguaje cercano y directo para que tanto el docente como los visitantes de la Landing Page conocieran cómo trabajamos como equipo. Mis tareas principales fueron documentar el despliegue del back y actualizar la nueva versión de la landing Page incluyendo nuevas secciónes como precios y sección de preguntas.</p><p><b><i>TB2</i></b><br>- Expuso en el video de TB2 la gestión de misiones de Flight Operations y su conexión con la Web Application desplegada.
        </td>
       <td>
         <p><b><i>AV1</i></b><br>Como equipo, durante AV1 desarrollamos nuestra capacidad de comunicación oral mediante la presentación de los diferentes componentes de AgriDron Solutions. Cada integrante comunicó los resultados y decisiones de su parte del proyecto, empleando recursos audiovisuales como diapositivas, diagramas, mockups y demostraciones para facilitar la comprensión de la información. Esto permitió presentar de manera organizada la propuesta, el diseño y la arquitectura de la solución, adaptando la explicación al objetivo de cada sección.</p>
         <p><b><i>TB1</i></b><br>En esta entrega cada integrante expuso el Bounded Context a su cargo con apoyo de diagramas, adaptando el lenguaje técnico para que la arquitectura fuera comprensible para el docente y el resto del equipo. A diferencia de AV1, el equipo ensayó la exposición en conjunto y usó las preguntas recibidas para comprobar que cada mensaje había llegado de forma clara, lo que fortaleció la coherencia de la presentación.</p>
-        <p><b><i>AV2</i></b><br>En AV2 la comunicación oral se trasladó al formato audiovisual: además del video de exposición, cada integrante grabó su testimonio ante cámara para el video About the Team, que también está dirigido a los visitantes de la Landing Page. Esto nos exigió explicar el trabajo técnico de cada Bounded Context en pocos minutos y con un lenguaje comprensible para personas que no conocen el código, apoyándonos en ejemplos concretos (las reglas de alerta del clima, el ciclo de vida de la misión y las reglas del inventario) y en reflexiones honestas sobre lo que funcionó y lo que debemos mejorar como equipo.</p>
+        <p><b><i>AV2</i></b><br>En AV2 la comunicación oral se trasladó al formato audiovisual: además del video de exposición, cada integrante grabó su testimonio ante cámara para el video About the Team, que también está dirigido a los visitantes de la Landing Page. Esto nos exigió explicar el trabajo técnico de cada Bounded Context en pocos minutos y con un lenguaje comprensible para personas que no conocen el código, apoyándonos en ejemplos concretos (las reglas de alerta del clima, el ciclo de vida de la misión y las reglas del inventario) y en reflexiones honestas sobre lo que funcionó y lo que debemos mejorar como equipo.</p><p><b><i>TB2</i></b><br> La exposición final permitió explicar a una audiencia técnica y no técnica el producto terminado, mostrando en vivo los flujos principales de la Web Application conectada a los Web Services.
       </td>
     </tr>
     <tr>
@@ -330,11 +349,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><b>Damacen Galindo, Italo Gianfranco</b></p>
         <p><b><i>AV1</i></b><br>Elaboré el Capítulo I del informe, desarrollando el Startup Profile, el Solution Profile, los antecedentes, la problemática y los componentes del proceso Lean UX. Organicé la información de forma sintetizada y revisé la redacción antes de cada commit para comunicar con claridad el propósito y la propuesta de valor de la solución.</p>
         <p><b><i>TB1</i></b><br>Amplié el Análisis competitivo (2.1.1) y la tabla de Herramientas del proyecto (5.1.1.2), siguiendo la estructura de tablas exigida por el enunciado. Verifiqué que la información fuera consistente con el resto del informe y corregí ortografía y formato antes de integrarla.</p>
-        <p><b><i>AV2</i></b><br>Redacté los mensajes que la aplicación muestra al operador en el módulo del clima: la alerta por viento fuerte, el aviso de condiciones favorables para fumigar, el mensaje cuando no se permite el acceso a la ubicación y el aviso cuando los datos meteorológicos no están disponibles, cuidando que fueran breves y comprensibles para un usuario no técnico. En el backend revisé el cliente HTTP del servicio meteorológico y su manejo de respuestas y errores externos (S3-T32), para mantener claro el contrato de integración que consumen los demás módulos.</p>
+        <p><b><i>AV2</i></b><br>Redacté los mensajes que la aplicación muestra al operador en el módulo del clima: la alerta por viento fuerte, el aviso de condiciones favorables para fumigar, el mensaje cuando no se permite el acceso a la ubicación y el aviso cuando los datos meteorológicos no están disponibles, cuidando que fueran breves y comprensibles para un usuario no técnico. En el backend revisé el cliente HTTP del servicio meteorológico y su manejo de respuestas y errores externos (S3-T32), para mantener claro el contrato de integración que consumen los demás módulos.</p> <p><b><i>TB2</i></b><br>Redactó la documentación de endpoints del Sprint 4 (Services Documentation Evidence) para IAM e Inventory & Resource Management.
         <p><b>Nicho Huillcañahui, Edwin Noe</b></p>
         <p><b><i>AV1</i></b><br>Redacté las secciones de Análisis competitivo, diseño y registro de entrevistas y Needfinding, describiendo las respuestas de los entrevistados y sustentando con porcentajes las características de cada segmento. Seguí la estructura de tablas exigida y revisé ortografía y gramática antes de publicar.</p>
         <p><b><i>TB1</i></b><br>Redacté la documentación técnica del Bounded Context Inventory & Resource Management, especificando sus entidades y sus cuatro capas siguiendo los principios de DDD. Mantuve la nomenclatura en inglés para facilitar la integración con el código del equipo.</p>
-        <p><b><i>AV2</i></b><br>Implementé los endpoints de drones y boquillas en la rama feature/inventoryAndResourceManagement del backend (S3-T17 y S3-T18). Documenté cada endpoint con anotaciones OpenAPI, indicando su propósito y los códigos de respuesta posibles (por ejemplo, 409 cuando el número de serie ya existe y 422 cuando la boquilla no tiene unidades instalables), para que el equipo de frontend sepa cómo interpretar cada error sin leer el código. Además, escribí comentarios Javadoc en los agregados, value objects y servicios explicando las reglas de negocio del registro de drones y del stock de boquillas.</p>
+        <p><b><i>AV2</i></b><br>Implementé los endpoints de drones y boquillas en la rama feature/inventoryAndResourceManagement del backend (S3-T17 y S3-T18). Documenté cada endpoint con anotaciones OpenAPI, indicando su propósito y los códigos de respuesta posibles (por ejemplo, 409 cuando el número de serie ya existe y 422 cuando la boquilla no tiene unidades instalables), para que el equipo de frontend sepa cómo interpretar cada error sin leer el código. Además, escribí comentarios Javadoc en los agregados, value objects y servicios explicando las reglas de negocio del registro de drones y del stock de boquillas.</p> <p><b><i>TB2</i></b><br>Redactó el Sprint Planning 4, el Sprint Backlog 4 y el Team Collaboration Insights del Sprint 4, y actualizó el Registro de Versiones y las conclusiones del informe.
         <p><b>Ramírez Gutiérrez, Gabriel</b></p>
         <p><b><i>AV1</i></b><br>Diseñé y desarrollé la Landing Page, definiendo su estructura, su contenido visual y la distribución de sus secciones para comunicar el valor de la solución de forma clara y atractiva.</p>
         <p><b><i>TB1</i></b><br>Redacté los textos actualizados de la Landing Page (propuesta de valor, planes y llamados a la acción) con un lenguaje breve y orientado a cada segmento. Antes de publicarlos verifiqué su ortografía y su coherencia con la información del informe.</p>
@@ -346,12 +365,12 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <p><b>Vásquez Roncal, Alexander Felipe</b></p>
         <p><b><i>AV1</i></b><br>Creé la organización en GitHub para el trabajo colaborativo del equipo y redacté la documentación de los Capítulos III y IV, organizando las User Stories y la descripción de los Mock-ups.</p>
         <p><b><i>TB1</i></b><br>Coordiné la integración de las ramas del proyecto y revisé el README completo antes de la entrega, verificando que la estructura y los enlaces fueran correctos.</p>
-        <p><b><i>AV2</i></b><br>Creé el proyecto base del backend en Spring Boot, implementé el Bounded Context Shared y redacté el documento docs/backend-conventions.md con las pautas que el equipo debía seguir al construir cada Bounded Context. En Field Management documenté la paginación y el ordenamiento de su API, y revisé que los casos de uso, servicios, repositorios y controladores del backend respetaran la arquitectura establecida (S3-T31). Mantuve commits convencionales (feat, fix, docs, test, perf) para que el historial del repositorio comunicara con claridad cada cambio.</p>
+        <p><b><i>AV2</i></b><br>Creé el proyecto base del backend en Spring Boot, implementé el Bounded Context Shared y redacté el documento docs/backend-conventions.md con las pautas que el equipo debía seguir al construir cada Bounded Context. En Field Management documenté la paginación y el ordenamiento de su API, y revisé que los casos de uso, servicios, repositorios y controladores del backend respetaran la arquitectura establecida (S3-T31). Mantuve commits convencionales (feat, fix, docs, test, perf) para que el historial del repositorio comunicara con claridad cada cambio.</p> <p><b><i>TB2</i></b><br>Redactó las evidencias de desarrollo y despliegue del Sprint 4 para Field Management y Flight Operations.
 </td>
       <td>
         <p><b><i>AV1</i></b><br>Como equipo, durante AV1 elaboramos y consolidamos la documentación de AgriDron Solutions, distribuyendo la redacción de los diferentes capítulos y componentes del proyecto. Se empleó un lenguaje técnico y estructurado para documentar la propuesta de solución, así como los aspectos de diseño, arquitectura, implementación y gestión del desarrollo. La integración de los aportes de los integrantes permitió mantener una estructura coherente en el informe y comunicar de forma clara las decisiones y resultados obtenidos.</p>
         <p><b><i>TB1</i></b><br>En esta entrega el equipo corrigió el informe a partir de la retroalimentación de AV1 y documentó los Bounded Contexts con nomenclatura en inglés, manteniendo la coherencia de términos entre el informe, los diagramas y el código. Cada sección se revisó en ortografía, formato y enlaces antes de integrarse mediante pull requests, lo que permitió validar la calidad del informe antes de su presentación.</p>
-        <p><b><i>AV2</i></b><br>En AV2 la comunicación escrita se extendió al código y a los servicios: documentamos los endpoints con OpenAPI/Swagger para que cualquier integrante pudiera consumirlos sin leer la implementación, explicamos las reglas de negocio con comentarios en el código, definimos convenciones comunes para el backend y usamos commits convencionales para que el historial de los repositorios reflejara el avance de cada Bounded Context. Además, mantuvimos el Sprint Backlog 3 y el tablero de Trello con el estado de cada tarea, lo que permitió comunicar con transparencia el avance real del sprint.</p>
+        <p><b><i>AV2</i></b><br>En AV2 la comunicación escrita se extendió al código y a los servicios: documentamos los endpoints con OpenAPI/Swagger para que cualquier integrante pudiera consumirlos sin leer la implementación, explicamos las reglas de negocio con comentarios en el código, definimos convenciones comunes para el backend y usamos commits convencionales para que el historial de los repositorios reflejara el avance de cada Bounded Context. Además, mantuvimos el Sprint Backlog 3 y el tablero de Trello con el estado de cada tarea, lo que permitió comunicar con transparencia el avance real del sprint.</p><p><b><i>TB2</i></b><br>La documentación de endpoints, evidencias y conclusiones finales permitió dejar por escrito el estado real del producto, de forma trazable desde los requisitos hasta la implementación.
       </td>
     </tr>
   </tbody>
@@ -4227,8 +4246,8 @@ La coordinación entre los integrantes permitió relacionar las User Stories con
 | Aspecto | Descripción |
 |:---|:---|
 | Sprint 3 Goal | Consolidar la primera versión integrada de AgriDron Solutions mediante la implementación y conexión de los servicios RESTful con la Web Application. Se priorizará la gestión de misiones, estados operativos y resultados de vuelo, junto con la integración de los recursos e información analítica relacionados. Además, se actualizarán la Landing Page y la Web Application, se preparará el primer despliegue de los Web Services y se elaborarán las primeras versiones de los videos About the Product y About the Team. |
-| Velocity | Por completar |
-| Sum of Story Points | Por completar |
+| Velocity | 70 story points (historias cerradas en el Sprint 3) |
+| Sum of Story Points | 129 story points (43 historias del Sprint Backlog 3) |
 
 El Sprint 3 busca avanzar desde una aplicación que cuenta con interfaces y funcionalidades parcialmente conectadas hacia una solución con mayor integración con los servicios backend propios del proyecto. La prioridad será implementar el flujo de Flight Operations, debido a que la planificación y gestión de misiones constituye una funcionalidad central de AgriDron Solutions.
 
@@ -4333,10 +4352,10 @@ El objetivo del Sprint 3 es consolidar la primera versión integrada de AgriDron
 | 3 | TU-010 | Configuración de CORS | S3-T68 | Configurar política CORS del backend | Configurar orígenes, métodos y encabezados permitidos para el consumo autorizado de la API desde los clientes del proyecto. | 2 | Gabriel Ramírez | In-Process |
 | 3 | — | Integración y despliegue | S3-T69 | Conectar la Web Application con el backend desplegado | Actualizar los environments de la Web Application para consumir los servicios desplegados, reemplazando direcciones locales y servicios simulados. | 3 | Gabriel Ramírez | Done |
 | 3 | — | Integración y despliegue | S3-T70 | Desplegar el backend y la base de datos en Render | Crear la base de datos PostgreSQL, configurar el web service con Docker y publicar la primera versión de los Web Services. | 4 | Alexander Vásquez | Done |
-| 3 | — | Integración y despliegue | S3-T71 | Desplegar la nueva versión de la Web Application | Compilar y publicar la Web Application en Firebase Hosting, incluyendo la regla de reescritura para rutas SPA. | 2 | Gabriel Ramírez | Done |
+| 3 | — | Integración y despliegue | S3-T71 | Desplegar la nueva versión de la Web Application | Compilar y publicar la Web Application en Firebase Hosting, incluyendo la regla de reescritura para rutas SPA. | 2 | Alexander Vásquez | Done |
 | 3 | — | Integración y despliegue | S3-T72 | Desplegar la nueva versión del Landing Page | Compilar y publicar la versión del Sprint 3 del Landing Page en Firebase Hosting. | 1 | Edwin Nicho | Done |
-| 3 | — | Videos del producto | S3-T73 | Elaborar el video About-the-Product | Guionizar, grabar y editar el video promocional del producto con escenas de la aplicación y testimonios de usuarios. | 5 | Alexander Vásquez | Done |
-| 3 | — | Videos del producto | S3-T74 | Elaborar el video About-the-Team | Guionizar, grabar y editar el video que presenta al equipo, su organización y el proceso de construcción del producto. | 5 | Sebastián Sayago | Done |
+| 3 | — | Videos del producto | S3-T73 | Elaborar el video About-the-Product | Guionizar, grabar y editar el video promocional del producto con escenas de la aplicación y testimonios de usuarios. | 5 | Alexander Vásquez and Edwin Nicho | Done |
+| 3 | — | Videos del producto | S3-T74 | Elaborar el video About-the-Team | Guionizar, grabar y editar el video que presenta al equipo, su organización y el proceso de construcción del producto. | 5 | Edwin Nicho  | Done |
 
 
 Los estados del backlog se actualizarán conforme avance el sprint. Las tareas relacionadas con endpoints se considerarán completadas cuando su implementación esté disponible en el backend y se haya verificado su comportamiento mediante solicitudes HTTP o pruebas de integración. La existencia de una interfaz o de un cliente API en el frontend no se considerará evidencia suficiente de que el servicio backend está implementado.
@@ -5052,10 +5071,6 @@ Se compiló la nueva versión del Landing Page con el comando `ng build` y se pu
 
 *Figura: Ejecución de `firebase deploy` y confirmación del despliegue del Landing Page en Firebase Hosting.*
 
-![Historial de versiones del Landing Page en Firebase](assets/chapter5/sprint3/landing-firebase-console.png)
-
-*Figura: Historial de versiones de Firebase Hosting con la publicación del Sprint 3 del Landing Page.*
-
 ##### Despliegue de la Web Application
 
 Se actualizaron los environments de la Web Application con la URL de los Web Services desplegados en Render, se compiló la aplicación y se publicó en Firebase Hosting, con la regla de reescritura necesaria para las rutas de la SPA.
@@ -5067,10 +5082,6 @@ Se actualizaron los environments de la Web Application con la URL de los Web Ser
 ![Despliegue de la Web Application en Firebase Hosting](assets/chapter5/sprint3/frontend-firebase-deploy.png)
 
 *Figura: Ejecución de `firebase deploy` y confirmación del despliegue de la Web Application en Firebase Hosting.*
-
-![Historial de versiones de la Web Application en Firebase](assets/chapter5/sprint3/frontend-firebase-console.png)
-
-*Figura: Historial de versiones de Firebase Hosting con la publicación del Sprint 3 de la Web Application.*
 
 ##### Despliegue de los Web Services
 
@@ -5148,6 +5159,759 @@ La colaboración se evidenciará mediante el historial de commits, pull requests
 *Descripción: Contribuciones de los integrantes al repositorio de los Web Services durante el Sprint 3 (Insights → Contributors).*
 
 ![Resumen de actividad de los Web Services en Pulse](assets/chapter5/sprint3/InsightPulse-Backend.png)
+
+*Descripción: Resumen de Pulse (último mes) del repositorio de los Web Services, que contabiliza los commits de los autores en todas las ramas.*
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Sprint Planning 4
+
+| Campo                            | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|:---------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sprint #                         | 4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| Sprint Planning Background       | En este sprint se continuará con la implementación de AgriDron Solutions, enfocándose en consolidar la integración entre la Web Application y los servicios RESTful desarrollados con Spring Boot. Se priorizará el desarrollo del Bounded Context Flight Operations, especialmente la gestión de misiones, sus estados y resultados. También se continuará con los contextos de Field Management, Inventory & Resource Management y Analytics & Reporting, además de mantener la integración con el servicio meteorológico externo. |
+| Date                             | `16/11/2026`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Time                             | 4:00 pm                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Attendees                        | `Edwin Noe Nicho Huillcañahui, Italo Gianfranco Damacen Galindo y Alexander Felipe Vásquez Roncal`                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Sprint 3 - Review Summary        | Se revisó el resultado del Sprint 3. En la Web Application se completaron la delimitación de parcelas sobre el mapa con el cálculo de su superficie, la consulta del clima con sus alertas, el registro, listado y calendario de misiones, el detalle de la misión en ejecución, los reportes con exportación a PDF y las vistas de drones, boquillas, mantenimientos y fallas. En los Web Services se publicaron en Render los endpoints de Field Management, Analytics & Reporting, drones y boquillas. Quedaron en proceso o pendientes los endpoints de misiones, de usuarios e inicio de sesión, de agroquímicos, de registros de mantenimiento y de incidentes de drones. |
+| Sprint 3 - Retrospective Summary | El equipo identificó que varias vistas de la Web Application ya estaban terminadas, pero seguían consumiendo servicios simulados porque sus endpoints aún no existían en el backend. Como mejora, se acordó priorizar los endpoints pendientes de Flight Operations, Identity & Access Management e Inventory & Resource Management, y conectar cada vista con el backend desplegado en cuanto su endpoint estuviera disponible, verificando su comportamiento mediante solicitudes HTTP antes de dar la tarea por terminada. |
+
+##### Sprint Goal & User Stories
+
+| Aspecto             | Descripción                                                                                                                                          |
+|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Sprint 4 Goal       | Consolidar la **última** versión integrada de AgriDron Solutions mediante la implementación y conexión de los servicios RESTful con la Web Application.  |
+| Velocity            | `79 story points`                                                                                                                                        |
+| Sum of Story Points | `79 story points (24 User Stories y Technical Stories)`                                                                                                                                      |
+
+El Sprint 4 busca avanzar desde una aplicación que cuenta con interfaces y funcionalidades parcialmente conectadas hacia una solución con mayor integración con los servicios backend propios del proyecto. La prioridad será implementar el flujo de Flight Operations, debido a que la planificación y gestión de misiones constituye una funcionalidad central de AgriDron Solutions.
+
+Como criterio de avance técnico final, se considerará el requisito del proyecto de contar con el 100 % de los endpoints implementados.
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+**Parte 1**
+
+| Team Member (Last Name, First Name) | GitHub Username | Identity & Access Management | Field Management | Flight Operations |
+|---|---|:---:|:---:|:---:|
+| Vásquez Roncal, Alexander Felipe | Dev-AlexanderVasquez | C | L | L |
+| Damacen Galindo, Italo Gianfranco | Ital0Dmc | C | — | C |
+| Nicho Huillcañahui, Edwin Noe | Edwindeploy21 | C| — | — |
+
+**Parte 2**
+
+| Team Member (Last Name, First Name) | GitHub Username | Weather Integration | Analytics & Reporting | Inventory & Resource Management |
+|---|---|:---:|:---:|:---:|
+| Vásquez Roncal, Alexander Felipe | Dev-AlexanderVasquez | — | L | C |
+| Damacen Galindo, Italo Gianfranco | Ital0Dmc | L | — | L |
+| Nicho Huillcañahui, Edwin Noe | Edwindeploy21 | — | C | L |
+
+La distribución guarda relación con las tareas del Sprint Backlog 4. Edwin lidera Identity & Access Management, con el apoyo de Italo en el registro de usuarios. Alexander lidera Field Management, Flight Operations y Analytics & Reporting, y colabora en Inventory & Resource Management con la carga inicial de agroquímicos. Italo lidera Weather Integration e Inventory & Resource Management, y colabora en Flight Operations.
+
+
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El objetivo del Sprint 4 es consolidar la última versión integrada de AgriDron Solutions: conectar la Web Application con todos los servicios RESTful desplegados.
+
+**Link del tablero de trabajo:** [https://trello.com/b/eAMb10nY/agridron-sprint-4](https://trello.com/b/eAMb10nY/agridron-sprint-4)
+
+![Sprint Backlog 4 en Trello](assets/chapter5/sprint-4.png)
+*Figura: Sprint Backlog 4 de AgriDron Solutions en Trello.*
+
+| Sprint # | Story Id | Story Title                                            | Task Id | Task Title                                                          | Task Description                                                                                                                                                                                                                             | Estimation (Hours) | Assigned To       | Status |
+|----------|----------|--------------------------------------------------------|---------|---------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|-------------------|--------|
+| 4        | TU-011   | Endpoints de fincas                                    | S4-T01  | Implementar la eliminación de fincas                                | Implementar DELETE /api/v1/farms/{farmId} para eliminar la finca junto con sus supervisores, parcelas y áreas de fumigación en una sola operación, respondiendo 204 o 404.                                                                   | 3                  | Alexander Vásquez | Done   |
+| 4        | TU-012   | Endpoints de parcelas                                  | S4-T02  | Implementar la eliminación de parcelas                              | Implementar DELETE /api/v1/parcels/{parcelId} con eliminación en cascada de sus áreas de fumigación, rechazando con 422 la eliminación de una parcela con misiones activas.                                                                  | 3                  | Alexander Vásquez | Done   |
+| 4        | TU-012   | Endpoints de parcelas                                  | S4-T03  | Permitir editar una parcela sin enviar su geometría                 | Hacer opcional la geometría en PUT /api/v1/parcels/{parcelId} para actualizar los datos de la parcela sin volver a enviar el polígono.                                                                                                       | 2                  | Alexander Vásquez | Done   |
+| 4        | TU-014   | Endpoints de zonas de fumigación                       | S4-T04  | Implementar la eliminación de áreas de fumigación                   | Implementar DELETE /api/v1/fumigation-areas/{fumigationAreaId}, respondiendo 204 o 404, y documentar las reglas de eliminación en docs/field-api.md.                                                                                         | 2                  | Alexander Vásquez | Done   |
+| 4        | FM-002   | Delimitación geográfica de parcela                     | S4-T05  | Corregir el registro de áreas de fumigación                         | Ajustar el formulario y el cálculo de la geometría del área de fumigación en la Web Application para enviarla con el formato que espera el backend.                                                                                          | 3                  | Alexander Vásquez | Done   |
+| 4        | TU-025   | Endpoints de misiones                                  | S4-T06  | Implementar el bounded context Flight Operations                    | Implementar el agregado Mission con su ciclo de vida, sus comandos y eventos, el repositorio JPA, los servicios de comandos y consultas y la migración V301 de la tabla de misiones.                                                         | 5                  | Alexander Vásquez | Done   |
+| 4        | TU-025   | Endpoints de misiones                                  | S4-T07  | Implementar los endpoints de misiones                               | Exponer en /api/v1/missions el registro (POST), la consulta con filtros y por identificador (GET) y el inicio, la finalización y la cancelación (PATCH).                                                                                     | 4                  | Alexander Vásquez | Done   |
+| 4        | TU-025   | Endpoints de misiones                                  | S4-T08  | Retirar las llaves foráneas entre contextos en la tabla de misiones | Eliminar las llaves foráneas de la tabla de misiones hacia parcelas, drones y boquillas (V301 y V302) para mantener independientes los bounded contexts.                                                                                     | 2                  | Alexander Vásquez | Done   |
+| 4        | TR-006   | Registro de incidentes del vuelo                       | S4-T09  | Implementar el registro de incidentes de misión                     | Implementar POST /api/v1/missions/{missionId}/incidents y la acción para reportar un incidente desde el detalle de la misión en la Web Application.                                                                                          | 3                  | Alexander Vásquez | Done   |
+| 4        | MI-001   | Solicitud de misión de fumigación                      | S4-T10  | Conectar el módulo de misiones con el backend                       | Reemplazar los servicios simulados del listado y el registro de misiones por /api/v1/missions, adaptando la entidad, el assembler y el store al contrato del backend.                                                                        | 4                  | Alexander Vásquez | Done   |
+| 4        | MI-002   | Asignación de dron e insumos a la misión               | S4-T11  | Rediseñar el formulario de creación de misión                       | Rediseñar el formulario de registro de misión e incorporar la selección del área de fumigación junto con la parcela y el dron asignado.                                                                                                      | 4                  | Alexander Vásquez | Done   |
+| 4        | TR-005   | Registro de finalización de misión                     | S4-T12  | Conectar el inicio, la finalización y la cancelación de misiones    | Agregar en el detalle de la misión las acciones para iniciarla, finalizarla con el área fumigada y cancelarla, usando los endpoints del backend.                                                                                             | 3                  | Alexander Vásquez | Done   |
+| 4        | TU-024   | Endpoints de usuarios                                  | S4-T13  | Implementar el bounded context Identity and Access Management       | Implementar usuarios y roles (ROLE_FARMER y ROLE_OPERATOR) siguiendo la estructura de learning-center, con la migración V101 y la carga inicial de roles al iniciar la aplicación.                                                           | 5                  | Edwin Nicho       | Done   |
+| 4        | TU-024   | Endpoints de usuarios                                  | S4-T14  | Implementar los endpoints de usuarios y roles                       | Implementar POST /api/v1/users para el registro con rol y correo único, GET /api/v1/users, GET /api/v1/users/{userId} y GET /api/v1/roles.                                                                                                   | 3                  | Edwin Nicho       | Done   |
+| 4        | TU-026   | Endpoint de inicio de sesión                           | S4-T15  | Implementar el endpoint de inicio de sesión                         | Implementar POST /api/v1/authentication/sign-in, validando las credenciales con BCrypt y devolviendo el token JWT del usuario.                                                                                                               | 3                  | Edwin Nicho       | Done   |
+| 4        | TU-002   | Implementación de seguridad y autenticación JWT        | S4-T16  | Proteger los endpoints con Spring Security y JWT                    | Configurar el filtro de autorización Bearer para exigir token en todos los endpoints, excepto el registro, el inicio de sesión y Swagger UI, y agregar las pruebas del IAM.                                                                  | 4                  | Edwin Nicho       | Done   |
+| 4        | AU-003   | Inicio de sesión seguro                                | S4-T17  | Conectar el inicio de sesión con el backend                         | Conectar el inicio de sesión de la Web Application con el backend, guardar el token, enviarlo en cada solicitud mediante un interceptor y proteger las rutas con un guard.                                                                   | 4                  | Edwin Nicho       | Done   |
+| 4        | AU-001   | Registro de usuario agricultor                         | S4-T18  | Conectar el registro de usuarios con el backend                     | Conectar el formulario de registro con POST /api/v1/users, incluyendo la selección del rol, el aviso de cuenta existente y el inicio de sesión automático.                                                                                   | 3                  | Italo Damacen     | Done   |
+| 4        | AU-003   | Inicio de sesión seguro                                | S4-T19  | Reorganizar el módulo IAM de la Web Application                     | Reestructurar el módulo IAM de la Web Application según learning-center, con store, comandos, entidad de usuario y un endpoint y assembler por operación.                                                                                    | 4                  | Edwin Nicho       | Done   |
+| 4        | TU-020   | Endpoint de drones                                     | S4-T20  | Completar los endpoints de drones                                   | Implementar en /api/v1/drones la actualización (PUT), el cambio de estado (PATCH), el cambio de boquilla (PUT) y la eliminación (DELETE).                                                                                                    | 3                  | Italo Damacen     | Done   |
+| 4        | TU-021   | Endpoint de boquillas                                  | S4-T21  | Completar los endpoints de boquillas                                | Implementar la actualización (PUT) y la eliminación (DELETE) en /api/v1/nozzles.                                                                                                                                                             | 2                  | Italo Damacen     | Done   |
+| 4        | TU-022   | Endpoint de agroquímicos                               | S4-T22  | Implementar los endpoints de agroquímicos                           | Implementar el CRUD de /api/v1/agrochemicals con la migración V602, validando el stock y rechazando fechas de vencimiento pasadas.                                                                                                           | 4                  | Italo Damacen     | Done   |
+| 4        | TU-023   | Endpoint de registros de mantenimiento                 | S4-T23  | Implementar los endpoints de registros de mantenimiento             | Implementar GET y POST en /api/v1/maintenance-records con la migración V603. Un mantenimiento preventivo actualiza las fechas de mantenimiento del dron en la misma transacción.                                                             | 3                  | Italo Damacen     | Done   |
+| 4        | TU-027   | Endpoint de incidentes de drones                       | S4-T24  | Implementar los endpoints de incidentes de drones                   | Implementar GET y POST en /api/v1/drone-incidents y POST /{droneIncidentId}/repair con la migración V604. Reportar una falla deja el dron fuera de servicio y la reparación registra un mantenimiento correctivo y lo devuelve a disponible. | 4                  | Italo Damacen     | Done   |
+| 4        | DR-005   | Programación de mantenimiento preventivo               | S4-T25  | Conectar los mantenimientos del dron con el backend                 | Conectar la vista de mantenimiento del dron en la Web Application con /api/v1/maintenance-records.                                                                                                                                           | 2                  | Italo Damacen     | Done   |
+| 4        | DR-006   | Registro de fallas e incidentes de equipo              | S4-T26  | Conectar el reporte de fallas y la reparación con el backend        | Conectar en el detalle del dron el reporte de fallas y el registro de la reparación con /api/v1/drone-incidents.                                                                                                                             | 3                  | Italo Damacen     | Done   |
+| 4        | DR-003   | Registro de agroquímicos e insumos                     | S4-T27  | Enrutar los recursos de Inventory al backend real                   | Agregar /agrochemicals, /maintenance-records y /drone-incidents a las rutas que el interceptor híbrido de la Web Application envía al backend desplegado.                                                                                    | 1                  | Italo Damacen     | Done   |
+| 4        | DR-003   | Registro de agroquímicos e insumos                     | S4-T28  | Cargar el catálogo inicial de agroquímicos                          | Agregar la migración V605 con los agroquímicos iniciales del catálogo.                                                                                                                                                                       | 1                  | Alexander Vásquez | Done   |
+| 4        | TU-006   | Manejo global de excepciones e intercepción de errores | S4-T29  | Mostrar los mensajes de error del backend                           | Leer el cuerpo Problem Details de las respuestas de error en la clase base de endpoints de la Web Application para mostrar el mensaje de negocio en lugar del estado HTTP genérico.                                                          | 2                  | Alexander Vásquez | Done   |
+| 4        | TU-008   | Documentación interactiva de API con OpenAPI/Swagger   | S4-T30  | Documentar los endpoints de IAM                                     | Documentar con Springdoc OpenAPI los endpoints de IAM y registrar su contrato en docs/iam-api.md.                                                                                                                                            | 2                  | Italo Damacen     | Done   |
+| 4        | TU-008   | Documentación interactiva de API con OpenAPI/Swagger   | S4-T31  | Documentar los endpoints de Inventory & Resource Management         | Documentar con Springdoc OpenAPI los endpoints de Inventory & Resource Management.                                                                                                                                                           | 2                  | Italo Damacen     | Done   |
+
+
+Al cierre del sprint, las 31 tareas quedaron en estado Done. Las tareas de endpoints se dieron por completadas cuando su implementación estuvo disponible en el backend desplegado y se verificó su comportamiento mediante solicitudes HTTP desde Swagger UI o pruebas de integración. La existencia de una interfaz o de un cliente API en el frontend no se consideró evidencia suficiente de que el servicio backend estaba implementado.
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+
+Durante el Sprint 4 se trabajó en los 3 productos de AgriDron Solutions. En la Landing Page se actualizó la sección del Video About-the-Product con la versión final del video y se corrigieron los enlaces hacia la Web Application desplegada. En la Web Application se completaron los módulos de Field Management, Flight Operations, Inventory & Resource Management, Analytics & Reporting y Weather Integration, y se conectaron con los Web Services desplegados. En el Web Services, se implementaron los bounded contexts Shared, Identity & Access Management, Field Management, Flight Operations, Inventory & Resource Management y Analytics & Reporting, junto con su configuración para el despliegue en Render.
+
+- **Flight Operations:** implementación de los servicios para gestionar misiones, resultados, incidencias y estados operativos, permitiendo registrar y consultar las operaciones de fumigación.
+- **Field Management:** revisión y ampliación de los servicios de gestión de fincas, parcelas, cultivos y zonas de fumigación.
+- **Inventory & Resource Management:** implementación de los servicios para gestionar drones, agroquímicos, boquillas, registros de mantenimiento e incidencias relacionadas con los drones.
+- **Analytics & Reporting:** integración de reportes, historiales, métricas operativas e indicadores de rendimiento con la información generada por las operaciones.
+- **Weather Integration:** mantenimiento de la integración con Open-Meteo y los servicios externos utilizados para obtener información meteorológica y geográfica.
+- **Web Application:** actualización de la integración con los servicios backend y mejora de las interfaces correspondientes a los módulos implementados.
+- **Landing Page:** actualización del Video About-the-Product y corrección de los enlaces de los call-to-action hacia la Web Application desplegada.
+
+Las siguientes tablas presentan, para cada repositorio, los commits de implementación realizados durante el Sprint 4 (desde el 16/11/2026).
+
+##### Landing Page
+
+**Repositorio:** [https://github.com/Opensource-UPC/AgiDron-LandingPage-7760-G3](https://github.com/Opensource-UPC/AgiDron-LandingPage-7760-G3)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| Opensource-UPC/AgiDron-LandingPage-7760-G3 | feature/Sprint-3 | 2d298a4 | feat(landing): update about-the-product video and web app links | — | 01/12/2026 |
+| Opensource-UPC/AgiDron-LandingPage-7760-G3 | main | d22fcee | Merge pull request #6 from Opensource-UPC/feature/Sprint-3 | feat(landing): update about-the-product video and web app links | 01/12/2026 |
+
+##### Web Application
+
+**Repositorio:** [https://github.com/Opensource-UPC/Agridron-frontend](https://github.com/Opensource-UPC/Agridron-frontend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 65bedc9 | feat: se hicieron cambios en drones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 9d283cf | feat(inventory): connect inventory views to the new backend endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | e98e1df | Merge pull request #23 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 8f90f12 | Merge pull request #22 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 53fc298 | feat: se agrego el area de fumigacion a la creacion de misiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 9626485 | fix: se modifico la creacion de areas de fumigacion | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 6044b60 | Merge pull request #21 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | bf01c21 | Merge pull request #20 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | f2a6199 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-frontend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | feature/fieldManagement | 4368011 | feat(iam): connect authentication to the real backend | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | main | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | main | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | main | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | main | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | main | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 9d283cf | feat(inventory): connect inventory views to the new backend endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | e98e1df | Merge pull request #23 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 8f90f12 | Merge pull request #22 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 53fc298 | feat: se agrego el area de fumigacion a la creacion de misiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 9626485 | fix: se modifico la creacion de areas de fumigacion | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 6044b60 | Merge pull request #21 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | bf01c21 | Merge pull request #20 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | f2a6199 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-frontend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/develop | 4368011 | feat(iam): connect authentication to the real backend | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 65bedc9 | feat: se hicieron cambios en drones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 9d283cf | feat(inventory): connect inventory views to the new backend endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | e98e1df | Merge pull request #23 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 8f90f12 | Merge pull request #22 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 53fc298 | feat: se agrego el area de fumigacion a la creacion de misiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 9626485 | fix: se modifico la creacion de areas de fumigacion | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 6044b60 | Merge pull request #21 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | bf01c21 | Merge pull request #20 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | f2a6199 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-frontend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/feature/fieldManagement | 4368011 | feat(iam): connect authentication to the real backend | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/main | f0e3e94 | feat: se cambio el formulario de crear mision | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/main | 149adb6 | feat: se modifico missiones | — | 28/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/main | 812d10d | feat: se modifico misiones | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/main | 711f3ad | feat: se modifico interceptor | — | 27/11/2026 |
+| Opensource-UPC/Agridron-frontend | origin/main | e8cc10d | feat: se modifico interceptor | — | 27/11/2026 |
+
+##### Web Services
+
+**Repositorio:** [https://github.com/Opensource-UPC/Agridron-backend](https://github.com/Opensource-UPC/Agridron-backend)
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| Opensource-UPC/Agridron-backend | develop | 8ec4472 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into develop | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 3de0de1 | Merge pull request #15 from Opensource-UPC/feature/fieldManagement | feat: se  conectó las vistas de Inventory con los nuevos endpoints de… | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 8ec4472 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into develop | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 3de0de1 | Merge pull request #15 from Opensource-UPC/feature/fieldManagement | feat: se  conectó las vistas de Inventory con los nuevos endpoints de… | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | main | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 8ec4472 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into develop | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 3de0de1 | Merge pull request #15 from Opensource-UPC/feature/fieldManagement | feat: se  conectó las vistas de Inventory con los nuevos endpoints de… | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 8ec4472 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into develop | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 3de0de1 | Merge pull request #15 from Opensource-UPC/feature/fieldManagement | feat: se  conectó las vistas de Inventory con los nuevos endpoints de… | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/develop | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/feature/fieldManagement | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 8ec4472 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into develop | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | c6e6bb0 | fix(build): use maven:3.10.2-eclipse-temurin-27 image to avoid maven wrapper download during docker build | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 3de0de1 | Merge pull request #15 from Opensource-UPC/feature/fieldManagement | feat: se  conectó las vistas de Inventory con los nuevos endpoints de… | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 55d2f8c | feat: se  conectó las vistas de Inventory con los nuevos endpoints del backend. | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 083d626 | Merge pull request #14 from Opensource-UPC/develop | Develop | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 4124976 | Merge pull request #13 from Opensource-UPC/feature/fieldManagement | Feature/field management | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 55d0b4d | feat: se edio y modificaron las migraciones sql | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 06e2794 | Merge branch 'develop' of https://github.com/Opensource-UPC/Agridron-backend into feature/fieldManagement | — | 28/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 52e2971 | Merge pull request #12 from Opensource-UPC/feature/fieldManagement | Feature/field management | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 9b1683e | fix(flight): drop cross-context foreign keys from mission migration | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | 911ba27 | feat(flight): implement Flight Operations bounded context (V300-V399) | - Mission aggregate root with full lifecycle (SCHEDULED → IN_PROGRESS → COMPLETED/CANCELLED) - Domain commands: Create, Start, Complete, Cancel, ReportIncident - Domain events: MissionRegistered, MissionStarted, MissionCompleted, MissionCancelled, MissionIncidentReported - MissionRepository port + JPA adapter (MissionRepositoryImpl) - MissionCommandServiceImpl + MissionQueryServiceImpl (transactional) - REST controller at /api/v1/missions with endpoints V301-V340: POST /api/v1/missions (V301) schedule; GET /api/v1/missions (V302) list with filters; GET /api/v1/missions/{id} (V303) get by id; PATCH /api/v1/missions/{id}/start (V310) start; PATCH /api/v1/missions/{id}/complete (V320) complete; PATCH /api/v1/missions/{id}/cancel (V330) cancel; POST /api/v1/missions/{id}/incidents (V340) report incident - Flyway migration V301__create_mission.sql with FKs to parcel/drone/nozzle - MissionParcelUsageAdapter replaces NoActiveMissionsParcelUsageAdapter (@Primary) | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | origin/main | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 4 se consolidó la última versión integrada de AgriDron Solutions. La Web Application permite la creación, el seguimiento y la finalización de misiones, la generación de reportes con exportación a PDF y la gestión de drones, boquillas, mantenimientos y agroquímicos. Además, la Web Application pasó a consumir los Web Services desplegados en lugar de servicios simulados.
+
+**Productos desplegados**
+
+| Producto                  | Enlace                                                                                                                         |
+|---------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Landing Page              | [https://os-agridronlandingpage.web.app/](https://os-agridronlandingpage.web.app/)                                             |
+| Web Application           | [https://os-agridronfrontend.web.app](https://os-agridronfrontend.web.app) (usuario: `admin`, contraseña: `admin123`)          |
+| Web Services (Swagger UI) | [https://os-agridronbackend.onrender.com/swagger-ui/index.html](https://os-agridronbackend.onrender.com/swagger-ui/index.html) |
+
+
+**Video de navegación del Sprint 4**
+
+En el siguiente video se muestra la navegación por las vistas implementadas durante el sprint.
+
+| Campo    | Detalle                                   |
+|----------|-------------------------------------------|
+| YouTube  | [Ver video](https://youtu.be/gx92sZgQWgE) |
+| Duración | 06:35                                     |
+
+
+##### Web Application
+
+Se completaron las vistas de los módulos de la Web Application y se conectaron con los servicios RESTful desplegados.
+
+###### Inicio
+
+![Vista de inicio de la aplicación web](assets/chapter5/new-frontend1.png)
+
+*Figura: Vista de inicio de la aplicación web, con el resumen de la operación agrícola (fincas, parcelas, cultivos y áreas de fumigación), accesos rápidos a los módulos y el estado del clima en tiempo real obtenido de Open-Meteo, con la indicación de si las condiciones son favorables para fumigar.*
+
+###### Detalle de parcela
+
+![Detalle de una parcela](assets/chapter5/new-frontend2.png)
+
+*Figura: Detalle de una parcela, que muestra su área, finca, cultivo y geometría, junto con su delimitación como polígono sobre el mapa satelital y la opción de consultar el clima de la parcela.*
+
+###### Misiones
+
+![Módulo de misiones](assets/chapter5/new-frontend3.png)
+
+*Figura: Módulo de misiones, con la lista de operaciones de fumigación, filtros por estado (planificadas, en progreso, completadas y pausadas), búsqueda por lote, finca o cultivo, y el progreso de cada misión con su dron, cultivo y fecha asignados.*
+
+###### Cultivos
+
+![Módulo de cultivos](assets/chapter5/new-frontend4.png)
+
+*Figura: Módulo de cultivos, donde el usuario registra, edita y elimina los cultivos y variedades que siembra en sus parcelas.*
+
+###### Nueva área de fumigación
+
+![Formulario de registro de un área de fumigación](assets/chapter5/new-frontend5.png)
+
+*Figura: Formulario de registro de un área de fumigación. El usuario selecciona la parcela y traza el polígono sobre el mapa satelital, y el área se calcula automáticamente.*
+
+###### Reportes e historial
+
+![Módulo de reportes e historial](assets/chapter5/new-frontend6.png)
+
+*Figura: Módulo de reportes e historial en la pestaña «Uso de insumos», con filtros por finca y rango de fechas, el consumo de agroquímicos por finca y producto, y el detalle de reportes por misión con opciones para visualizarlos y descargarlos.*
+
+###### Gestión de flota de drones
+
+![Módulo de gestión de la flota de drones](assets/chapter5/new-frontend7.png)
+
+*Figura: Módulo de gestión de la flota de drones, que muestra para cada equipo su modelo, número de serie, estado, nivel de batería, boquilla, capacidad del tanque y fecha del próximo servicio, con accesos a su detalle, su historial de mantenimiento y las boquillas de pulverización.*
+
+###### Agroquímicos
+
+![Módulo de agroquímicos](assets/chapter5/new-frontend8.png)
+
+*Figura: Módulo de agroquímicos, con el inventario de productos (stock, stock mínimo con alerta de stock bajo y fecha de vencimiento) y el formulario para registrar un nuevo agroquímico.*
+
+###### Inicio de sesión
+
+![Inicio de sesión](assets/chapter5/sprint4/webapp-sign-in.png)
+
+*Figura: Inicio de sesión de la Web Application conectado a `POST /api/v1/authentication/sign-in`. El token JWT se guarda y se envía en cada solicitud mediante un interceptor.*
+
+###### Registro de usuario
+
+![Registro de usuario](assets/chapter5/sprint4/webapp-sign-up.png)
+
+*Figura: Registro de usuario con la selección del rol (agricultor u operador técnico), conectado a `POST /api/v1/users`.*
+
+###### Detalle de misión
+
+![Detalle de misión](assets/chapter5/sprint4/webapp-mission-detail.png)
+
+*Figura: Monitoreo de una misión en progreso, con su avance por etapas y las acciones para reportar un incidente, pausar la misión o finalizarla, conectadas a los endpoints de `/api/v1/missions`.*
+
+###### Mantenimientos y fallas del dron
+
+![Mantenimientos y fallas del dron](assets/chapter5/sprint4/webapp-drone-incidents.png)
+
+*Figura: Detalle del dron con su historial de mantenimiento y el reporte de fallas. Al reportar una falla el dron queda fuera de servicio, y al registrar la reparación vuelve a estar disponible.*
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se documentaron con OpenAPI los Web Services de AgriDron Solutions, mediante la biblioteca Springdoc OpenAPI integrada en el backend Spring Boot. La documentación se publicó junto con el despliegue en Render y permite consultar e invocar desde Swagger UI 68 operaciones de 17 recursos, organizadas en los bounded contexts Identity & Access Management, Field Management, Flight Operations, Inventory & Resource Management y Analytics & Reporting, además de un endpoint compartido de estado. Cada operación especifica su verbo HTTP, su ruta, sus parámetros, el cuerpo de la solicitud y la estructura de la respuesta. En este sprint se agregaron los endpoints de Identity & Access Management y de Flight Operations, los recursos de agroquímicos, registros de mantenimiento e incidentes de drones, y nuevas operaciones de edición y eliminación en Field Management e Inventory & Resource Management.
+
+| Recurso | Enlace |
+|---|---|
+| Swagger UI (documentación desplegada) | [https://os-agridronbackend.onrender.com/swagger-ui/index.html](https://os-agridronbackend.onrender.com/swagger-ui/index.html) |
+| Especificación OpenAPI (JSON) | [https://os-agridronbackend.onrender.com/v3/api-docs](https://os-agridronbackend.onrender.com/v3/api-docs) |
+| Repositorio de Web Services | [https://github.com/Opensource-UPC/Agridron-backend](https://github.com/Opensource-UPC/Agridron-backend) |
+
+Las operaciones de consulta responden `200 OK`, las de registro `201 Created` y las de eliminación `204 No Content`. Los errores devuelven un cuerpo en formato JSON Problem Details: `400 Bad Request` para datos inválidos, `404 Not Found` para un recurso inexistente, `409 Conflict` para un conflicto de estado y `422 Unprocessable Entity` para la violación de una regla de negocio. Con excepción del registro de usuarios, el inicio de sesión, el estado de la API y Swagger UI, todas las operaciones requieren el token JWT en el encabezado `Authorization: Bearer {token}` y responden `401 Unauthorized` si no se envía o no es válido.
+
+**Commits de documentación del Sprint 4**
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| Opensource-UPC/Agridron-backend | develop | 7374c63 | feat(iam): add identity and access management bounded context | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | e8a1455 | feat(field): allow optional geometry in parcel update endpoint | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | feature/fieldManagement | 7bc71e0 | feat(field): add delete endpoints for farms, parcels and fumigation areas | — | 27/11/2026 |
+| Opensource-UPC/Agridron-backend | develop | ba7efcb | feat(inventory): complete inventory and resource management endpoints | — | 28/11/2026 |
+
+Estos commits agregan las anotaciones OpenAPI de los controllers y actualizan la documentación del repositorio (`docs/iam-api.md`, `docs/field-api.md` y `docs/backend-conventions.md`).
+
+##### Endpoint Documentation
+
+##### Identity & Access Management
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Users | POST | `POST /api/v1/users` | Body: `username` (3 a 50 caracteres), `email`, `password` (mínimo 8 caracteres), `roles` (`ROLE_FARMER` o `ROLE_OPERATOR`) | `201` con el usuario registrado (`id`, `username`, `email`, `roles`). `400` si los datos no son válidos y `409` si el usuario ya existe. | [Users](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Users) |
+| Users | GET | `GET /api/v1/users` | Header: `Authorization: Bearer {token}` | `200` con la lista de usuarios. `401` sin token válido. | [Users](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Users) |
+| Users | GET | `GET /api/v1/users/{userId}` | Path: `userId`. Header: `Authorization` | `200` con el usuario. `404` si no existe. | [Users](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Users) |
+| Authentication | POST | `POST /api/v1/authentication/sign-in` | Body: `username`, `password` | `200` con `id`, `username`, `roles` y el `token` JWT. `401` si las credenciales son incorrectas. | [Authentication](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Authentication) |
+| Roles | GET | `GET /api/v1/roles` | Header: `Authorization` | `200` con los roles disponibles (`id`, `name`). `401` sin token válido. | [Roles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Roles) |
+
+**Ejemplo de respuesta – `POST /api/v1/authentication/sign-in`**
+
+```json
+{
+  "id": 1,
+  "username": "juan.perez",
+  "roles": ["ROLE_FARMER"],
+  "token": "eyJhbGciOiJIUzI1NiIs..."
+}
+```
+
+La respuesta devuelve los datos del usuario autenticado y el token JWT. La Web Application guarda el token y lo envía en el encabezado `Authorization` de cada solicitud para acceder a los demás endpoints.
+
+##### Field Management
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Farms | POST | `POST /api/v1/farms` | Body: `ownerId`, `name`, `location`, `department`, `image` (opcional) | `201` con la finca creada. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | GET | `GET /api/v1/farms?ownerId={ownerId}&page=0&size=10&sort=name,asc` | Query: `ownerId` (obligatorio), `page`, `size`, `sort` | `200` con la lista de fincas del propietario. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | GET | `GET /api/v1/farms/{farmId}` | Path: `farmId` | `200` con la finca; `404` si no existe. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | PUT | `PUT /api/v1/farms/{farmId}` | Path: `farmId`. Body: `name`, `location`, `department`, `image` | `200` con la finca actualizada. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | POST | `POST /api/v1/farms/{farmId}/supervisors` | Path: `farmId`. Body: `supervisorId` | `201` con la finca y su lista de supervisores. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | DELETE | `DELETE /api/v1/farms/{farmId}/supervisors/{supervisorId}` | Path: `farmId`, `supervisorId` | `200` con la finca sin el supervisor retirado. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Farms | DELETE | `DELETE /api/v1/farms/{farmId}` | Path: `farmId` | `204` y elimina la finca con sus supervisores, parcelas y áreas de fumigación. `404` si no existe. | [Farms](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Farms) |
+| Parcels | POST | `POST /api/v1/parcels` | Body: `farmId`, `name`, `geometry` (GeoJSON Polygon), `cropId`, `phenologicalStage`, `image` (opcional) | `201` con la parcela y su área calculada en hectáreas. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | GET | `GET /api/v1/parcels?farmId={farmId}&status=ACTIVE&cropId={cropId}&minAreaHectares=1&maxAreaHectares=20` | Query (opcionales): `farmId`, `status` (`ACTIVE`, `INACTIVE`), `cropId`, `minAreaHectares`, `maxAreaHectares`, `page`, `size`, `sort` | `200` con las parcelas que cumplen los filtros. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | GET | `GET /api/v1/parcels/{parcelId}` | Path: `parcelId` | `200` con la parcela; `404` si no existe. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | PUT | `PUT /api/v1/parcels/{parcelId}` | Path: `parcelId`. Body: `name`, `cropId`, `phenologicalStage`, `image` | `200` con la parcela actualizada. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | PUT | `PUT /api/v1/parcels/{parcelId}/geometry` | Path: `parcelId`. Body: polígono GeoJSON (`type`, `coordinates`) | `200` con la nueva geometría y el área recalculada. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | PATCH | `PATCH /api/v1/parcels/{parcelId}/status` | Path: `parcelId`. Body: `status` (`ACTIVE`, `INACTIVE`) | `200` con la parcela y su nuevo estado. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Parcels | DELETE | `DELETE /api/v1/parcels/{parcelId}` | Path: `parcelId` | `204` y elimina la parcela con sus áreas de fumigación. `404` si no existe y `422` si tiene misiones activas. | [Parcels](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Parcels) |
+| Crops | GET | `GET /api/v1/crops?page=0&size=10&sort=name,asc` | Query (opcionales): `page`, `size`, `sort` | `200` con el catálogo de cultivos (`id`, `name`, `variety`). | [Crops](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Crops) |
+| Crops | GET | `GET /api/v1/crops/{cropId}` | Path: `cropId` | `200` con el cultivo; `404` si no existe. | [Crops](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Crops) |
+| Fumigation Areas | POST | `POST /api/v1/fumigation-areas` | Body: `parcelId`, `geometry` (GeoJSON Polygon) | `201` con el área delimitada y su superficie en hectáreas. | [Fumigation Areas](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Fumigation%20Areas) |
+| Fumigation Areas | GET | `GET /api/v1/fumigation-areas?parcelId={parcelId}` | Query: `parcelId` (obligatorio), `page`, `size`, `sort` | `200` con las áreas de fumigación de la parcela. | [Fumigation Areas](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Fumigation%20Areas) |
+| Fumigation Areas | GET | `GET /api/v1/fumigation-areas/{fumigationAreaId}` | Path: `fumigationAreaId` | `200` con el área; `404` si no existe. | [Fumigation Areas](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Fumigation%20Areas) |
+| Fumigation Areas | PUT | `PUT /api/v1/fumigation-areas/{fumigationAreaId}` | Path: `fumigationAreaId`. Body: polígono GeoJSON (`type`, `coordinates`) | `200` con la nueva delimitación y el área recalculada. | [Fumigation Areas](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Fumigation%20Areas) |
+| Fumigation Areas | DELETE | `DELETE /api/v1/fumigation-areas/{fumigationAreaId}` | Path: `fumigationAreaId` | `204` y elimina el área de fumigación. `404` si no existe. | [Fumigation Areas](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Fumigation%20Areas) |
+
+**Ejemplo de respuesta – `GET /api/v1/parcels/{parcelId}`**
+
+```json
+{
+  "id": 1,
+  "farmId": 1,
+  "cropId": 2,
+  "name": "Parcela Sur",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[[-76.3891, -13.0785], [-76.3862, -13.0785], [-76.3862, -13.0812], [-76.3891, -13.0812], [-76.3891, -13.0785]]]
+  },
+  "areaHectares": 12.5,
+  "status": "ACTIVE",
+  "phenologicalStage": "VEGETATIVE",
+  "image": null
+}
+```
+
+La respuesta devuelve la parcela con su geometría en formato GeoJSON y el área en hectáreas calculada por el backend a partir del polígono, de modo que la Web Application no necesita calcularla.
+
+##### Flight Operations
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Missions | POST | `POST /api/v1/missions` | Body: `parcelId`, `droneId`, `nozzleId`, `title`, `description` (opcional), `scheduledAt` (fecha y hora ISO) | `201` con la misión en estado `SCHEDULED`. `400` si faltan datos y `409` si la parcela o el dron ya tienen una misión activa. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | GET | `GET /api/v1/missions?parcelId={parcelId}&status=SCHEDULED&fromDate=2026-12-01T00:00:00Z` | Query (opcionales): `parcelId`, `droneId`, `status` (`SCHEDULED`, `IN_PROGRESS`, `COMPLETED`, `CANCELLED`), `fromDate`, `toDate`, `page`, `size` | `200` con las misiones que cumplen los filtros. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | GET | `GET /api/v1/missions/{missionId}` | Path: `missionId` | `200` con la misión. `404` si no existe. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | PATCH | `PATCH /api/v1/missions/{missionId}/start` | Path: `missionId` | `200` con la misión en `IN_PROGRESS`. `409` si no está en `SCHEDULED`. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | PATCH | `PATCH /api/v1/missions/{missionId}/complete` | Path: `missionId`. Body: `areaSprayedHectares` (mayor que 0) | `200` con la misión en `COMPLETED` y el área fumigada. `409` si no está en `IN_PROGRESS`. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | PATCH | `PATCH /api/v1/missions/{missionId}/cancel` | Path: `missionId` | `200` con la misión en `CANCELLED`. `409` si ya estaba completada o cancelada. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+| Missions | POST | `POST /api/v1/missions/{missionId}/incidents` | Path: `missionId`. Body: `description` | `200` con la misión y la descripción del incidente. `409` si la misión no está en `IN_PROGRESS`. | [Missions](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Missions) |
+
+**Ejemplo de respuesta – `GET /api/v1/missions/{missionId}`**
+
+```json
+{
+  "id": 1,
+  "parcelId": 1,
+  "droneId": 1,
+  "nozzleId": 1,
+  "title": "Fumigación Parcela Sur",
+  "description": "Aplicación de fungicida, ciclo 3",
+  "scheduledAt": "2026-12-01T08:00:00Z",
+  "startedAt": null,
+  "completedAt": null,
+  "areaSprayedHectares": null,
+  "incidentDescription": null,
+  "status": "SCHEDULED"
+}
+```
+
+La respuesta devuelve la misión con la parcela, el dron y la boquilla asignados, y su estado en el ciclo de vida (`SCHEDULED`, `IN_PROGRESS`, `COMPLETED` o `CANCELLED`). Las fechas de inicio y fin, el área fumigada y el incidente se completan a medida que la misión avanza, y la Web Application los usa para mostrar el progreso.
+
+##### Inventory & Resource Management
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Drones | GET | `GET /api/v1/drones` | Sin parámetros | `200` con la flota de drones ordenada por `id`. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Drones | GET | `GET /api/v1/drones/{droneId}` | Path: `droneId` | `200` con el dron; `404` si no existe. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Drones | POST | `POST /api/v1/drones` | Body: `serialNumber`, `model`, `batteryLevel`, `nozzleId`, `tankCapacityLiters`, `lastMaintenanceDate` (opcional), `nextMaintenanceDate` (opcional), `urlimg` | `201` con el dron registrado y estado inicial `AVAILABLE`. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Nozzles | GET | `GET /api/v1/nozzles` | Sin parámetros | `200` con los tipos de boquilla y su stock, ordenados por `id`. | [Nozzles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Nozzles) |
+| Nozzles | GET | `GET /api/v1/nozzles/{nozzleId}` | Path: `nozzleId` | `200` con el tipo de boquilla; `404` si no existe. | [Nozzles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Nozzles) |
+| Nozzles | POST | `POST /api/v1/nozzles` | Body: `type`, `diameterMm`, `goodUnits`, `wornUnits`, `damagedUnits` | `201` con el tipo de boquilla y su stock inicial. | [Nozzles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Nozzles) |
+| Drones | PUT | `PUT /api/v1/drones/{droneId}` | Path: `droneId`. Body: `model`, `batteryLevel`, `status`, `tankCapacityLiters`, `lastMaintenanceDate`, `nextMaintenanceDate`, `urlimg` | `200` con el dron actualizado. `404` si no existe. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Drones | PATCH | `PATCH /api/v1/drones/{droneId}/status` | Path: `droneId`. Body: `status` (`available`, `in-flight`, `maintenance`, `out-of-service`) | `200` con el dron en su nuevo estado. `400` si el estado no existe. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Drones | PUT | `PUT /api/v1/drones/{droneId}/nozzle` | Path: `droneId`. Body: `nozzleId`, `retiredState` (`good`, `worn`, `damaged`) | `200` con el dron y su nueva boquilla. `422` si el dron está en vuelo o la boquilla no tiene unidades instalables. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Drones | DELETE | `DELETE /api/v1/drones/{droneId}` | Path: `droneId` | `204` y elimina el dron. `409` si está en vuelo. | [Drones](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drones) |
+| Nozzles | PUT | `PUT /api/v1/nozzles/{nozzleId}` | Path: `nozzleId`. Body: `type`, `diameterMm`, `goodUnits`, `wornUnits`, `damagedUnits` | `200` con el tipo de boquilla actualizado. `404` si no existe. | [Nozzles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Nozzles) |
+| Nozzles | DELETE | `DELETE /api/v1/nozzles/{nozzleId}` | Path: `nozzleId` | `204` y elimina el tipo de boquilla. `409` si está instalada en un dron. | [Nozzles](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Nozzles) |
+| Agrochemicals | GET | `GET /api/v1/agrochemicals` | Sin parámetros | `200` con los agroquímicos, indicando en `lowStock` y `expired` si tienen stock bajo o están vencidos. | [Agrochemicals](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Agrochemicals) |
+| Agrochemicals | GET | `GET /api/v1/agrochemicals/{agrochemicalId}` | Path: `agrochemicalId` | `200` con el agroquímico. `404` si no existe. | [Agrochemicals](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Agrochemicals) |
+| Agrochemicals | POST | `POST /api/v1/agrochemicals` | Body: `name`, `type`, `activeIngredient`, `recommendedDoseLitersPerHa`, `stockLiters`, `minimumStockLiters`, `expirationDate` (`yyyy-MM-dd`) | `201` con el agroquímico registrado. `400` si faltan datos o la fecha de vencimiento ya pasó. | [Agrochemicals](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Agrochemicals) |
+| Agrochemicals | PUT | `PUT /api/v1/agrochemicals/{agrochemicalId}` | Path: `agrochemicalId`. Body: los mismos campos del registro | `200` con el agroquímico actualizado. `404` si no existe. | [Agrochemicals](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Agrochemicals) |
+| Agrochemicals | DELETE | `DELETE /api/v1/agrochemicals/{agrochemicalId}` | Path: `agrochemicalId` | `204` y elimina el agroquímico. `404` si no existe. | [Agrochemicals](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Agrochemicals) |
+| Maintenance Records | GET | `GET /api/v1/maintenance-records` | Sin parámetros | `200` con el historial técnico de los drones. | [Maintenance Records](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Maintenance%20records) |
+| Maintenance Records | GET | `GET /api/v1/maintenance-records/{maintenanceRecordId}` | Path: `maintenanceRecordId` | `200` con el registro. `404` si no existe. | [Maintenance Records](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Maintenance%20records) |
+| Maintenance Records | POST | `POST /api/v1/maintenance-records` | Body: `droneId`, `date`, `type` (`preventive` o `corrective`), `description`, `technician`, `nextMaintenanceDate` (obligatorio si es preventivo) | `201` con el registro. Un mantenimiento preventivo actualiza las fechas de mantenimiento del dron. `400` si la fecha es futura y `404` si el dron no existe. | [Maintenance Records](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Maintenance%20records) |
+| Drone Incidents | GET | `GET /api/v1/drone-incidents` | Sin parámetros | `200` con las fallas reportadas y su estado (`reported` o `resolved`). | [Drone Incidents](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drone%20incidents) |
+| Drone Incidents | GET | `GET /api/v1/drone-incidents/{droneIncidentId}` | Path: `droneIncidentId` | `200` con el incidente. `404` si no existe. | [Drone Incidents](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drone%20incidents) |
+| Drone Incidents | POST | `POST /api/v1/drone-incidents` | Body: `droneId`, `description` | `201` con el incidente en estado `reported` y el dron fuera de servicio. `409` si el dron ya tiene una falla pendiente y `422` si ya está fuera de servicio. | [Drone Incidents](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drone%20incidents) |
+| Drone Incidents | POST | `POST /api/v1/drone-incidents/{droneIncidentId}/repair` | Path: `droneIncidentId`. Body: `date`, `description`, `technician` | `200` con el incidente resuelto y el `repairRecordId` del mantenimiento correctivo registrado. El dron vuelve a estar disponible. `422` si ya estaba resuelto. | [Drone Incidents](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Drone%20incidents) |
+
+**Ejemplo de respuesta – `GET /api/v1/drones/{droneId}`**
+
+```json
+{
+  "id": 1,
+  "serialNumber": "DRN-2026-0101",
+  "model": "RTX-6030",
+  "batteryLevel": 80,
+  "status": "AVAILABLE",
+  "nozzleId": 1,
+  "tankCapacityLiters": 35.0,
+  "lastMaintenanceDate": "2026-11-04",
+  "nextMaintenanceDate": "2027-01-05",
+  "urlimg": "https://.../drone.png",
+  "flightHours": 0
+}
+```
+
+La respuesta devuelve los datos técnicos del dron, su estado operativo (`AVAILABLE`, `IN_FLIGHT`, `MAINTENANCE` u `OUT_OF_SERVICE`), las horas de vuelo acumuladas y las fechas de mantenimiento, información que la Web Application usa para mostrar la flota y decidir qué drones pueden asignarse a una misión.
+
+##### Analytics & Reporting
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Mission Reports | POST | `POST /api/v1/mission-reports` | Body: `missionId`, `parcelId`, `type` (`MISSION_SUMMARY`, `PHYTOSANITARY`), `treatedArea`, `appliedVolume`, `observations` | `201` con el reporte generado. | [Mission reports](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20reports) |
+| Mission Reports | GET | `GET /api/v1/mission-reports?missionId={id}&parcelIds=1,2&type=PHYTOSANITARY&from=2026-11-01&to=2026-11-30` | Query (opcionales): `missionId`, `parcelIds`, `type`, `from`, `to` (fechas ISO) | `200` con los reportes que cumplen los filtros. | [Mission reports](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20reports) |
+| Mission Reports | GET | `GET /api/v1/mission-reports/{reportId}` | Path: `reportId` | `200` con el reporte y sus métricas; `404` si no existe. | [Mission reports](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20reports) |
+| Mission Reports | POST | `POST /api/v1/mission-reports/{reportId}/metrics` | Path: `reportId`. Body: `name`, `value`, `unit` | `201` con el reporte y la métrica agregada. | [Mission reports](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20reports) |
+| Mission Reports | DELETE | `DELETE /api/v1/mission-reports/{reportId}` | Path: `reportId` | Confirmación de la eliminación; `404` si no existe. | [Mission reports](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20reports) |
+| Mission Histories | POST | `POST /api/v1/mission-histories` | Body: `missionId`, `parcelId`, `finalStatus` (`COMPLETED`, `CANCELLED`), `completedAt` | `201` con el registro del historial. | [Mission histories](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20histories) |
+| Mission Histories | GET | `GET /api/v1/mission-histories?parcelIds=1,2&status=COMPLETED&from=2026-11-01&to=2026-11-30` | Query (opcionales): `missionId`, `parcelIds`, `status`, `from`, `to` | `200` con el historial que cumple los filtros. | [Mission histories](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20histories) |
+| Mission Histories | GET | `GET /api/v1/mission-histories/{historyId}` | Path: `historyId` | `200` con el registro; `404` si no existe. | [Mission histories](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Mission%20histories) |
+| Performance Indicators | GET | `GET /api/v1/performance-indicators?period=2026-11` | Query (opcional): `period` | `200` con los indicadores del periodo. | [Performance indicators](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Performance%20indicators) |
+| Performance Indicators | POST | `POST /api/v1/performance-indicators/calculations` | Body: `period` | `201` con los indicadores calculados para el periodo. | [Performance indicators](https://os-agridronbackend.onrender.com/swagger-ui/index.html#/Performance%20indicators) |
+
+**Ejemplo de respuesta – `GET /api/v1/mission-reports/{reportId}`**
+
+```json
+{
+  "id": 1,
+  "missionId": 1,
+  "parcelId": 1,
+  "type": "PHYTOSANITARY",
+  "treatedArea": 12.5,
+  "appliedVolume": 38.0,
+  "observations": "Aplicación completada sin incidencias.",
+  "generatedAt": "2026-11-11T15:20:00Z",
+  "metrics": [
+    { "name": "Tiempo de vuelo", "value": 42, "unit": "min" }
+  ]
+}
+```
+
+La respuesta devuelve el reporte técnico de la misión con el área tratada, el volumen aplicado, las observaciones y sus métricas operativas. Con estos datos la Web Application construye la vista de reportes y el PDF que recibe el agricultor.
+
+##### Shared
+
+| Endpoint | Verbo | Sintaxis de llamada | Parámetros | Respuesta | Documentación |
+|---|---|---|---|---|---|
+| Status | GET | `GET /api/v1/status` | Sin parámetros | `200` con un mensaje que confirma que la API está en ejecución, por ejemplo `{ "message": "AgriDron API is running" }`. | [Swagger UI](https://os-agridronbackend.onrender.com/swagger-ui/index.html) |
+
+##### Evidencia de interacción con la documentación
+
+Las siguientes capturas muestran la interacción con la documentación desplegada en Render, usando datos de muestra, para los endpoints agregados en el Sprint 4.
+
+**Documentación general de los servicios**
+
+![Swagger UI general](assets/chapter5/sprint4/swagger-overview.png)
+
+*Figura: Vista general de Swagger UI con los endpoints de AgriDron Solutions agrupados por recurso.*
+
+**Inicio de sesión**
+
+![Inicio de sesión en Swagger](assets/chapter5/sprint4/swagger-sign-in.png)
+
+*Figura: Ejecución de `POST /api/v1/authentication/sign-in` con un usuario de prueba. La respuesta `200` devuelve el id, el username, los roles y el token JWT.*
+
+**Autorización con el token JWT**
+
+![Authorize en Swagger](assets/chapter5/sprint4/swagger-authorize.png)
+
+*Figura: Registro del token JWT en el botón Authorize de Swagger UI. A partir de este paso, las solicitudes a los endpoints protegidos incluyen el encabezado `Authorization: Bearer {token}`.*
+
+**Registro de una misión**
+
+![Registro de misión en Swagger](assets/chapter5/sprint4/swagger-create-mission.png)
+
+*Figura: Registro de una misión con `POST /api/v1/missions`. La respuesta `201` devuelve la misión en estado `SCHEDULED` con la parcela, el dron y la boquilla asignados.*
+
+**Inicio de una misión**
+
+![Inicio de misión en Swagger](assets/chapter5/sprint4/swagger-start-mission.png)
+
+*Figura: Inicio de la misión con `PATCH /api/v1/missions/{missionId}/start`. La respuesta `200` devuelve la misión en estado `IN_PROGRESS`.*
+
+**Registro de un agroquímico**
+
+![Registro de agroquímico en Swagger](assets/chapter5/sprint4/swagger-create-agrochemical.png)
+
+*Figura: Registro de un agroquímico con `POST /api/v1/agrochemicals`. La respuesta `201` devuelve el agroquímico con su stock y su fecha de vencimiento.*
+
+**Reporte de una falla de dron**
+
+![Reporte de falla en Swagger](assets/chapter5/sprint4/swagger-drone-incident.png)
+
+*Figura: Reporte de una falla con `POST /api/v1/drone-incidents`. La respuesta `201` devuelve el incidente pendiente, y el dron pasa a estar fuera de servicio.*
+
+**Solicitud sin token**
+
+![Respuesta 401 en Swagger](assets/chapter5/sprint4/swagger-401.png)
+
+*Figura: Solicitud a `GET /api/v1/users` sin token. La respuesta `401 Unauthorized` confirma que el endpoint está protegido.*
+
+
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 4 se publicaron nuevas versiones de los tres productos. Los Web Services se volvieron a desplegar en Render después de corregir la imagen de construcción del Dockerfile (commit `c6e6bb0`), y la Web Application se configuró para consumir los servicios desplegados, reemplazando las direcciones locales y los servicios simulados utilizados durante el desarrollo, y se publicó en Firebase Hosting. El Landing Page también se volvió a publicar en Firebase Hosting con la versión final del Video About-the-Product y los enlaces corregidos hacia la Web Application.
+
+| Producto | Plataforma | Enlace |
+|---|---|---|
+| Landing Page | Firebase Hosting | [https://os-agridronlandingpage.web.app/](https://os-agridronlandingpage.web.app/) |
+| Web Application | Firebase Hosting | [https://os-agridronfrontend.web.app](https://os-agridronfrontend.web.app) |
+| Web Services | Render | [https://os-agridronbackend.onrender.com/swagger-ui/index.html](https://os-agridronbackend.onrender.com/swagger-ui/index.html) |
+
+##### Despliegue de la Web Application
+
+Se actualizaron los environments de la Web Application con la URL de los Web Services desplegados en Render, se compiló la aplicación y se publicó en Firebase Hosting, con la regla de reescritura necesaria para las rutas de la SPA.
+
+![Configuración del environment de la Web Application](assets/chapter5/sprint3/frontend-environment.png)
+
+*Figura: Environment de producción de la Web Application apuntando a los Web Services desplegados en Render.*
+
+![Despliegue de la Web Application en Firebase Hosting](assets/chapter5/sprint3/frontend-firebase-deploy.png)
+
+*Figura: Ejecución de `firebase deploy` y confirmación del despliegue de la Web Application en Firebase Hosting.*
+
+##### Despliegue de los Web Services
+
+La configuración de los Web Services en Render se realizó en el Sprint 3, a partir del repositorio del backend: [https://github.com/Opensource-UPC/Agridron-backend](https://github.com/Opensource-UPC/Agridron-backend). En ese sprint se creó el proyecto y la base de datos PostgreSQL, luego el web service vinculado al repositorio, y se configuraron sus parámetros de ejecución. En el Sprint 4 se reutilizó ese web service y se volvió a desplegar con el Dockerfile corregido, que usa la imagen `maven:3.10.2-eclipse-temurin-27` para evitar la descarga del Maven Wrapper durante la construcción.
+
+
+![Registro del despliegue del backend](assets/chapter5/sprint4/desplegandoBackend.png)
+
+*Figura: Registro de la ejecución del despliegue del backend en Render.*
+
+![Web service desplegado en Render](assets/chapter5/sprint3/evidenciaDespliegue.png)
+
+*Figura: Web service `os-agridronBackend` desplegado y en ejecución en Render.*
+
+![Documentación de los Web Services publicada](assets/chapter5/sprint3/backendDeployment.png)
+
+*Figura: Documentación OpenAPI de los Web Services disponible en la URL pública de Render.*
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, el equipo organizó sus actividades según las responsabilidades asignadas a cada Bounded Context. La coordinación se enfocó en conectar la Web Application con los Web Services desplegados, especialmente en Flight Operations, Identity & Access Management e Inventory & Resource Management, cuyos endpoints se implementaron en este sprint.
+
+Cada integrante desarrolló y documentó los avances de su aspecto asignado, utilizando ramas de funcionalidad y pull requests para integrar los cambios en los repositorios correspondientes. Se mantuvo la coordinación entre los responsables de Flight Operations e Inventory & Resource Management para compartir los datos de drones y boquillas que usan las misiones, evitando duplicidad de endpoints y responsabilidades.
+
+Asimismo, se dio seguimiento a las actividades mediante el tablero de trabajo del equipo, revisando el estado de las tareas, las dependencias entre módulos y los problemas encontrados durante la integración.
+
+La siguiente tabla resume la distribución del trabajo del Sprint 4 por integrante y Bounded Context, según las tareas del Sprint Backlog 4.
+
+| Integrante | Bounded Context | Tareas | Horas |
+|---|---|---|---|
+| Nicho Huillcañahui, Edwin Noe | Identity & Access Management | S4-T13 a S4-T17 y S4-T19 | 23 |
+| Vásquez Roncal, Alexander Felipe | Field Management | S4-T01 a S4-T05 | 13 |
+| Vásquez Roncal, Alexander Felipe | Flight Operations | S4-T06 a S4-T12 | 25 |
+| Vásquez Roncal, Alexander Felipe | Inventory & Resource Management | S4-T28 | 1 |
+| Vásquez Roncal, Alexander Felipe | Shared (manejo de errores en la Web Application) | S4-T29 | 2 |
+| Damacen Galindo, Italo Gianfranco | Inventory & Resource Management | S4-T20 a S4-T27 y S4-T31 | 24 |
+| Damacen Galindo, Italo Gianfranco | Identity & Access Management | S4-T18 y S4-T30 | 5 |
+
+En total, Alexander tuvo 14 tareas (41 horas), Italo 11 tareas (29 horas) y Edwin 6 tareas (23 horas).
+
+La colaboración se evidencia en el historial de commits, los pull requests y los registros de contribución de los repositorios, que se presentan a continuación.
+
+##### Web Application
+
+**Repositorio:** [https://github.com/Opensource-UPC/Agridron-frontend](https://github.com/Opensource-UPC/Agridron-frontend)
+
+![Contributors de la Web Application](assets/chapter5/sprint4/collaborationfrontend-contributors.png)
+
+*Descripción: Contribuciones de los integrantes al repositorio de la Web Application durante el Sprint 4 (Insights → Contributors).*
+
+![Resumen de actividad de la Web Application en Pulse](assets/chapter5/sprint4/InsightPulse-Fronted.png)
+
+*Descripción: Resumen de Pulse (último mes) de la Web Application, con 5 autores, 79 commits en todas las ramas y 8 pull requests integrados.*
+
+##### Web Services
+
+**Repositorio:** [https://github.com/Opensource-UPC/Agridron-backend](https://github.com/Opensource-UPC/Agridron-backend)
+
+![Contributors de los Web Services](assets/chapter5/sprint4/collaborationbackend-contributors.png)
+
+*Descripción: Contribuciones de los integrantes al repositorio de los Web Services durante el Sprint 4 (Insights → Contributors).*
+
+![Resumen de actividad de los Web Services en Pulse](assets/chapter5/sprint4/InsightPulse-Backend.png)
 
 *Descripción: Resumen de Pulse (último mes) del repositorio de los Web Services, que contabiliza los commits de los autores en todas las ramas.*
 
@@ -5285,7 +6049,7 @@ El 11 de noviembre de 2026, Alexander Vásquez entrevistó de forma virtual a An
 - **Sugerencias de mejora:** La participante no propuso cambios ni funcionalidades adicionales.
 - **Conclusión individual:** La validación fue muy positiva. La participante comprendió la propuesta de valor, completó las actividades de forma autónoma y percibió la delimitación de parcelas en el mapa, el seguimiento de misiones, el clima y los reportes como funcionalidades útiles para organizar sus actividades agrícolas.
 
-### Segmento 2: Pequeños y Medianos Agricultores / Propietarios de Fincas
+### Segmento 2: Operadores Técnicos y Proveedores de Servicios de Fumigación con Drones
 
 - ### Interview 2 - Valeria Mendoza
 
@@ -5329,11 +6093,11 @@ El 11 de noviembre de 2026, Edwin Nicho realizó la entrevista de validación co
 |---|---|
 | Nombre completo | Carlos Mendoza |
 | Edad | 42 años |
-| Distrito | ---- |
+| Distrito | No especificado |
 | Ocupación | Operador técnico y proveedor de servicios de fumigación con drones (aproximadamente 10 años de experiencia) |
 | Segmento | Segmento 2 – Operadores Técnicos y Proveedores de Servicios de Fumigación con Drones |
 | Fecha de entrevista | 09/11/2026 |
-| Duración | 11 minutos y 20 segundos) |
+| Duración | 11 minutos y 20 segundos |
 
 **Evidencias de la entrevista**
 
@@ -5744,7 +6508,7 @@ Estas apreciaciones corresponden a una entrevista individual. Sirven como eviden
 
 ## 5.4. Video About-the-Product
 
-El Video About-the-Product está dirigido a los visitantes del Landing Page que desean conocer la propuesta de AgriDron Solutions y a los usuarios de la Web Application que buscan entender cómo realizar sus tareas en la plataforma. Mantiene el tono cercano y profesional del producto, e incluye testimonios de usuarios que participaron en las entrevistas de validación.
+El Video About-the-Product está dirigido a los visitantes del Landing Page que desean conocer la propuesta de AgriDron Solutions y a los usuarios de la Web Application que buscan entender cómo realizar sus tareas en la plataforma. Presenta un recorrido por la versión final de la Web Application, conectada a los Web Services desplegados, con un tono cercano y profesional, consistente con el del producto.
 
 ![Captura del Video About-the-Product](assets/chapter5/sprint3/ScreenshotAboutTheProduct.png)
 
@@ -5752,19 +6516,16 @@ El Video About-the-Product está dirigido a los visitantes del Landing Page que 
 
 | Campo | Detalle |
 |---|---|
-| YouTube (incrustado en el Landing Page) | [Ver video](https://youtu.be/6XCNAZBxiAI) |
-| Duración | 04:49 |
+| YouTube (incrustado en el Landing Page) | [Ver video](https://youtu.be/gx92sZgQWgE) |
+| Duración | 06:35 |
 
 **Descripción del contenido**
 
-El video presenta un recorrido por la aplicación web de AgriDron Solutions: el dashboard con el estado del clima y la alerta de viento que indica cuándo no se recomienda fumigar; la gestión de fincas, parcelas y cultivos; la creación de una misión de fumigación con la selección de la parcela, el dron y el agroquímico; la delimitación de áreas de fumigación sobre el mapa; y los módulos de drones, agroquímicos y perfil. Luego, los usuarios comparten su experiencia: destacan que la plataforma centraliza en un solo lugar la información que antes manejaban por WhatsApp y Excel, que las parcelas delimitadas en el mapa les ahorrarían entre 40 minutos y una hora de reconocimiento en campo, y que las alertas climáticas y el reporte técnico les ayudan a justificar una suspensión ante el agricultor.
+El video inicia en el dashboard, con el widget del clima (temperatura, humedad, viento, precipitación y probabilidad de lluvia) y la indicación de si las condiciones son favorables para fumigar. Luego recorre la gestión de fincas y parcelas, incluyendo el registro de una nueva parcela delimitada sobre el mapa con el cálculo automático de su área, y la gestión de cultivos. Continúa con el registro de un área de fumigación dentro de la parcela, la flota de drones con su detalle y el cambio de boquilla, y el inventario de agroquímicos.
 
----
-
-<div style="page-break-after: always;"></div>
+La parte central del video muestra el ciclo completo de una misión de fumigación: su registro en un asistente por pasos (finca, parcela y área de fumigación, validación del clima, fecha, horario, dron y agroquímico), su autorización, su inicio y su finalización. Al finalizar la misión se genera su reporte, que puede visualizarse y exportarse en PDF, JSON o Excel. El recorrido termina con el uso de insumos, la comparación entre parcelas, los indicadores de rendimiento y el perfil del usuario con su rol.
 
 ## Conclusiones y recomendaciones
-
 <p align="justify">
 
 El desarrollo de AgriDron Solutions permitió llevar una propuesta inicial de solución tecnológica hacia la construcción de una plataforma web orientada a la planificación y gestión de operaciones de fumigación agrícola mediante drones. Durante el ciclo de vida del proyecto, el equipo desarrolló las etapas de identificación de necesidades, especificación de requisitos, diseño de experiencia de usuario, definición de arquitectura, implementación y despliegue, complementándolas con actividades de validación. Este proceso permitió mantener una relación entre las necesidades identificadas en los segmentos objetivo y las funcionalidades incorporadas progresivamente en el producto.
@@ -5781,7 +6542,7 @@ A partir de estos resultados, se definió una solución que centraliza diferente
 
 Los supuestos establecidos durante el proceso Lean UX permitieron orientar las decisiones de diseño y priorización de funcionalidades. A medida que avanzó el desarrollo, estos supuestos fueron contrastándose con las características de la solución implementada y con las observaciones obtenidas durante las actividades de validación.
 
-Los comentarios del operador técnico entrevistado respaldan la utilidad percibida de funcionalidades como la gestión de parcelas, la consulta de información de drones, el seguimiento de misiones y la centralización de información. Asimismo, sus observaciones permitieron identificar necesidades adicionales, como la actualización del stock de agroquímicos, la delimitación visual de parcelas y el registro de incidencias y hectáreas efectivamente tratadas.
+Los comentarios de los participantes de las entrevistas de validación respaldan la utilidad percibida de funcionalidades como la gestión de parcelas, la consulta de información de drones, el seguimiento de misiones y la centralización de información. Asimismo, sus observaciones permitieron identificar necesidades adicionales, como la actualización del stock de agroquímicos, la delimitación visual de parcelas y el registro de incidencias, que se incorporaron en el Sprint 4.
 
 Sin embargo, los resultados obtenidos no permiten confirmar cuantitativamente todas las hipótesis planteadas. En particular, beneficios como la reducción del 40 % del tiempo y costo de fumigación requieren pruebas en condiciones operativas reales y mediciones comparativas. Del mismo modo, el monitoreo de drones desarrollado dentro del alcance académico utiliza información simulada, por lo que no representa todavía una integración con telemetría de equipos físicos.
 
@@ -5791,23 +6552,23 @@ El proceso de diseño permitió establecer una arquitectura organizada mediante 
 
 La definición de diagramas de contexto, contenedores, componentes, clases y base de datos facilitó la identificación de responsabilidades y relaciones entre los diferentes elementos de la solución. Asimismo, la separación de responsabilidades entre la aplicación web, los servicios RESTful y la base de datos permitió establecer una estructura que favorece el mantenimiento y la evolución del producto.
 
-La correspondencia entre los artefactos de diseño y los componentes implementados constituye uno de los resultados importantes del proyecto, aunque la integración entre los diferentes contextos todavía puede fortalecerse para garantizar una gestión consistente de las operaciones y sus recursos asociados.
+La correspondencia entre los artefactos de diseño y los componentes implementados constituye uno de los resultados importantes del proyecto. En el backend, cada Bounded Context aplica el patrón CQRS, con Command Services y Query Services separados, y los contextos se comunican mediante identificadores y puertos en lugar de llaves foráneas, lo que mantiene su independencia.
 
 4. Sobre la implementación y el despliegue del producto
 
-Durante los tres primeros sprints se avanzó progresivamente desde la construcción de la Landing Page y la definición de la aplicación web hasta la implementación de funcionalidades y servicios backend propios del proyecto.
+Durante los cuatro sprints se avanzó progresivamente desde la construcción de la Landing Page y la definición de la aplicación web hasta la implementación completa de los servicios backend y su integración con la Web Application.
 
 La solución cuenta con una Landing Page y una Web Application desarrolladas para presentar la propuesta de valor y permitir la interacción con los diferentes módulos de AgriDron Solutions. Por otro lado, el backend desarrollado con Spring Boot incorpora servicios RESTful organizados por responsabilidades, cuya documentación mediante OpenAPI/Swagger facilita la identificación y consulta de las operaciones disponibles.
 
 La utilización de GitHub, GitFlow, Conventional Commits y repositorios separados para los componentes del producto permitió organizar el desarrollo colaborativo, mantener un historial de cambios y distribuir las responsabilidades entre los integrantes. Asimismo, las actividades de despliegue permitieron avanzar hacia la disponibilidad de los productos en entornos accesibles mediante sus respectivas direcciones web.
 
-No obstante, la implementación debe continuar evolucionando para completar las operaciones pendientes, fortalecer la integración entre los servicios y asegurar que los flujos principales de la aplicación funcionen de manera consistente con la persistencia del backend.
+Al cierre del Sprint 4, la Web Application dejó de usar servicios simulados y consume los Web Services desplegados en Render, protegidos con autenticación JWT. Los 68 endpoints de los Bounded Contexts Identity & Access Management, Field Management, Flight Operations, Inventory & Resource Management y Analytics & Reporting están implementados y documentados con OpenAPI, con lo que se cumplió el criterio de contar con el 100 % de los endpoints implementados.
 
 5. Sobre las actividades de validación
 
-Las entrevistas de validación permitieron obtener observaciones directamente relacionadas con la experiencia de interacción con la Landing Page y la aplicación web. En particular, la evaluación realizada con un operador técnico evidenció una percepción favorable sobre la organización de la información, la gestión de drones, el seguimiento de misiones y la centralización de las actividades operativas.
+Las entrevistas de validación permitieron obtener observaciones directamente relacionadas con la experiencia de interacción con la Landing Page y la aplicación web. En particular, las cuatro sesiones de validación, con participantes de ambos segmentos, evidenciaron una percepción favorable sobre la organización de la información, la gestión de drones, el seguimiento de misiones y la centralización de las actividades operativas.
 
-También se identificaron oportunidades de mejora que no habían sido consideradas con el mismo nivel de detalle durante las primeras etapas del proyecto. Entre ellas destacan la actualización del inventario de agroquímicos, la incorporación de herramientas visuales para delimitar parcelas y la posibilidad de registrar incidencias durante las operaciones.
+También se identificaron oportunidades de mejora que no habían sido consideradas con el mismo nivel de detalle durante las primeras etapas del proyecto. Entre ellas destacan la actualización del inventario de agroquímicos, la incorporación de herramientas visuales para delimitar parcelas y la posibilidad de registrar incidencias durante las operaciones, que se implementaron en el Sprint 4.
 
 Estos resultados muestran la importancia de incorporar retroalimentación de los usuarios durante el desarrollo de software, debido a que permite identificar necesidades adicionales y orientar las siguientes iteraciones del producto. Sin embargo, se requiere ampliar las entrevistas a los diferentes segmentos objetivo y completar las evaluaciones heurísticas para obtener una visión más representativa de la experiencia de uso.
 
@@ -5817,11 +6578,9 @@ A partir de los resultados obtenidos durante el desarrollo del proyecto, se prop
 
 Fortalecer la integración entre los Bounded Contexts: mejorar la comunicación entre Field Management, Flight Operations, Inventory & Resource Management y Analytics & Reporting, estableciendo validaciones que permitan mantener la consistencia de la información durante el ciclo de vida de una misión.
 
-Completar las funcionalidades de gestión de recursos: incorporar la actualización del stock de agroquímicos, mejorar la delimitación visual de parcelas y ampliar las operaciones relacionadas con la disponibilidad y asignación de drones e insumos.
+Integrar telemetría real de drones: reemplazar la telemetría simulada por datos de equipos físicos para monitorear las misiones en tiempo real y comparar las hectáreas tratadas con las planificadas.
 
-Ampliar las capacidades de seguimiento de misiones: incorporar el registro de incidencias, interrupciones operativas y hectáreas efectivamente tratadas, permitiendo comparar los resultados obtenidos con la planificación inicial.
-
-Mejorar la integración y cobertura de los servicios RESTful: completar las operaciones pendientes, fortalecer las validaciones de datos y mantener actualizada la documentación OpenAPI/Swagger de acuerdo con la implementación real del backend.
+Ampliar la cobertura de pruebas de los servicios RESTful: aumentar las pruebas unitarias y de integración, fortalecer las validaciones de datos y mantener actualizada la documentación OpenAPI/Swagger conforme evolucione el backend.
 
 Profundizar las actividades de validación con usuarios: realizar entrevistas adicionales con pequeños y medianos agricultores y operadores técnicos, complementando sus observaciones con evaluaciones heurísticas de usabilidad, arquitectura de información e inclusión.
 
@@ -5830,13 +6589,32 @@ Evaluar el producto en condiciones operativas reales: realizar pruebas con opera
 Continuar mejorando la experiencia de usuario: simplificar los flujos de interacción, reforzar la claridad de la información presentada y mantener una experiencia consistente entre la Landing Page y la Web Application.
 
 En conclusión, AgriDron Solutions constituye una primera versión funcional de una propuesta tecnológica orientada a mejorar la organización y supervisión de las operaciones de fumigación agrícola. El trabajo realizado permitió establecer una base de análisis, diseño, arquitectura e implementación sobre la cual se puede continuar desarrollando el producto. Asimismo, la experiencia obtenida durante el proyecto demostró la importancia de mantener la trazabilidad entre las necesidades de los usuarios, los requisitos, las decisiones técnicas y los resultados de implementación, considerando la retroalimentación como un elemento fundamental para la evolución continua de la solución.
-
+ 
 ---
 
 <div style="page-break-after: always;"></div>
 
 # Video About-The-Team
-| Grabación | [Ver entrevista](https://youtu.be/Rp80VaA6blU?si=nbTd9WPlPKGUWCDU) |
+
+El Video About-the-Team presenta el testimonio ante cámara de los integrantes del equipo AgriDron sobre el trabajo realizado durante el proyecto. Cada integrante describe el Bounded Context a su cargo, las decisiones técnicas que tomó y lo que aprendió, incluyendo el consumo de APIs externas, la organización del código por capas siguiendo Domain-Driven Design, la implementación de endpoints en Spring Boot y la integración entre el frontend y el backend. El video cierra con una retrospectiva sobre la dinámica del equipo: sus fortalezas, como la buena relación entre los integrantes y el cumplimiento de responsabilidades, y sus oportunidades de mejora, como la comunicación por WhatsApp y la presión en las fechas de entrega.
+
+![Captura del Video About-the-Team](assets/chapter5/sprint4/about-the-team.png)
+
+*Figura: Captura del Video About-the-Team de AgriDron Solutions.*
+
+| Campo | Detalle |
+|---|---|
+| YouTube (incrustado en el Landing Page) | [Ver video](https://youtu.be/hOdPidb9wbg) |
+| Duración | 04:58 |
+
+**Pauta de contenido**
+
+| Inicio (hh:mm:ss) | Sección |
+|---|---|
+| 00:00:00 | Testimonio de Damacen Galindo, Italo Gianfranco: Bounded Context Weather Integration, integración con Open-Meteo y reglas de alerta climática |
+| 00:01:12 | Testimonio de Nicho Huillcañahui, Edwin Noe: Bounded Context Inventory & Resource Management, endpoints de drones y boquillas, y aprendizajes de la integración entre frontend y backend |
+| 00:03:36 | Testimonio de Vásquez Roncal, Alexander Felipe: retrospectiva del trabajo en equipo, fortalezas y oportunidades de mejora |
+| 00:04:52 | Cierre del video |
 
 # Bibliografía
 
@@ -5877,13 +6655,10 @@ En conclusión, AgriDron Solutions constituye una primera versión funcional de 
 **Link del Backend**: [https://os-agridronbackend.onrender.com/swagger-ui/index.html](https://os-agridronbackend.onrender.com/swagger-ui/index.html)
 
 ## Anexo B: Videos de Exposiciones
-
 **Video de exposición AV1:** [https://docs.google.com/videos/d/1pFbq_PH-J9PrqSZVFdPyGlMX81-q0QI6ukJ0s55ZgIQ/edit?usp=sharing](https://docs.google.com/videos/d/1pFbq_PH-J9PrqSZVFdPyGlMX81-q0QI6ukJ0s55ZgIQ/edit?usp=sharing)
 
 **Video de exposición TB1:** [https://drive.google.com/file/d/1loJ4L6oNWmI1wZwD3GjeU7jel-wB317I/view?usp=sharing](https://drive.google.com/file/d/1O-s9MigZWVFCFA8_S-THkAxQdRwtlqxj/view?usp=drive_link)
 
 **Video de exposición AV2:** [https://drive.google.com/file/d/1JRFeGWDO-MlvRnVEQwpb2LppM6mA0_KG/view?usp=sharing](https://drive.google.com/file/d/1JRFeGWDO-MlvRnVEQwpb2LppM6mA0_KG/view?usp=sharing)
 
-## Anexo C: Otros
-
-**Enlace de miro:** [https://miro.com/app/board/uXjVHnbT8O4=/?share_link_id=43911574677](https://miro.com/app/board/uXjVHnbT8O4=/?share_link_id=43911574677)
+**Video de exposición TB2:** [LINK_VIDEO_TB2](LINK_VIDEO_TB2)
