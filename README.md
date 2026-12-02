@@ -6661,4 +6661,4 @@ El Video About-the-Team presenta el testimonio ante cámara de los integrantes d
 
 **Video de exposición AV2:** [https://drive.google.com/file/d/1JRFeGWDO-MlvRnVEQwpb2LppM6mA0_KG/view?usp=sharing](https://drive.google.com/file/d/1JRFeGWDO-MlvRnVEQwpb2LppM6mA0_KG/view?usp=sharing)
 
-**Video de exposición TB2:** [LINK_VIDEO_TB2](LINK_VIDEO_TB2)
+**Video de exposición TB2:** [LINK_VIDEO_TB2](https://youtu.be/4Xn2jLuxgwo)
